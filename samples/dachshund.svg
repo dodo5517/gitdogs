@@ -1528,7 +1528,7 @@
 </g>
 </defs>
 <g>
-<animate attributeName="opacity" values="1;0" keyTimes="0;0.0842" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="1;0" keyTimes="0;0.0857" dur="140s" calcMode="discrete" repeatCount="indefinite"/>
 <g transform="translate(340,0)">
 
 <g transform="translate(174,0) scale(-1,1)"><use href="#part_sleep"/></g>
@@ -1536,7 +1536,7 @@
 </g>
 
 <g opacity="0">
-<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.0842;0.1368" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.0857;0.1571" dur="140s" calcMode="discrete" repeatCount="indefinite"/>
 <g transform="translate(340,0)">
 
 <g transform="translate(180,0) scale(-1,1)"><use href="#part_doze"/></g>
@@ -1544,7 +1544,7 @@
 </g>
 
 <g opacity="0">
-<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.1368;0.1895" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.1571;0.2143" dur="140s" calcMode="discrete" repeatCount="indefinite"/>
 <g transform="translate(340,0)">
 
 <g transform="translate(168,0) scale(-1,1)"><use href="#part_stretch"/></g>
@@ -1552,7 +1552,7 @@
 </g>
 
 <g opacity="0">
-<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.1895;0.2316" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.2143;0.2714" dur="140s" calcMode="discrete" repeatCount="indefinite"/>
 <g transform="translate(340,0)">
 
 <g transform="translate(168,0) scale(-1,1)"><use href="#part_shake"/></g>
@@ -1560,23 +1560,23 @@
 </g>
 
 <g opacity="0">
-<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.2316;0.3263" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.2714;0.3357" dur="140s" calcMode="discrete" repeatCount="indefinite"/>
 <g>
-<animateTransform attributeName="transform" type="translate" values="340 0; 340 0; 560 0; 560 0" keyTimes="0; 0.2316; 0.3263; 1" dur="95s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="340 0; 340 0; 560 0; 560 0" keyTimes="0; 0.2714; 0.3357; 1" dur="140s" repeatCount="indefinite"/>
 <g><use href="#part_walk"/></g>
 </g>
 </g>
 
 <g opacity="0">
-<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.3263;0.4105" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.3357;0.3929" dur="140s" calcMode="discrete" repeatCount="indefinite"/>
 <g>
-<animateTransform attributeName="transform" type="translate" values="560 0; 560 0; 660 0; 660 0" keyTimes="0; 0.3263; 0.4105; 1" dur="95s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="560 0; 560 0; 660 0; 660 0" keyTimes="0; 0.3357; 0.3929; 1" dur="140s" repeatCount="indefinite"/>
 <g><use href="#part_sniff"/></g>
 </g>
 </g>
 
 <g opacity="0">
-<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.4105;0.4632" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.3929;0.45" dur="140s" calcMode="discrete" repeatCount="indefinite"/>
 <g transform="translate(660,0)">
 
 <g><use href="#part_dig"/></g>
@@ -1584,7 +1584,7 @@
 </g>
 
 <g opacity="0">
-<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.4632;0.5263" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.45;0.5214" dur="140s" calcMode="discrete" repeatCount="indefinite"/>
 <g transform="translate(660,0)">
 
 <g><use href="#part_observe"/></g>
@@ -1592,7 +1592,7 @@
 </g>
 
 <g opacity="0">
-<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5263;0.5684" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5214;0.5786" dur="140s" calcMode="discrete" repeatCount="indefinite"/>
 <g transform="translate(660,0)">
 
 <g transform="translate(12,0)"><use href="#part_react"/></g>
@@ -1600,7 +1600,7 @@
 </g>
 
 <g opacity="0">
-<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5684;0.6105" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5786;0.6357" dur="140s" calcMode="discrete" repeatCount="indefinite"/>
 <g transform="translate(660,0)">
 
 <g><use href="#part_bark"/></g>
@@ -1608,7 +1608,7 @@
 </g>
 
 <g opacity="0">
-<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.6105;0.6526" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.6357;0.6929" dur="140s" calcMode="discrete" repeatCount="indefinite"/>
 <g transform="translate(660,0)">
 
 <g><use href="#part_playbow"/></g>
@@ -1616,7 +1616,7 @@
 </g>
 
 <g opacity="0">
-<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.6526;0.6842" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.6929;0.7357" dur="140s" calcMode="discrete" repeatCount="indefinite"/>
 <g transform="translate(660,0)">
 
 <g><use href="#part_bounce"/></g>
@@ -1624,15 +1624,15 @@
 </g>
 
 <g opacity="0">
-<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.6842;0.7579" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.7357;0.7857" dur="140s" calcMode="discrete" repeatCount="indefinite"/>
 <g>
-<animateTransform attributeName="transform" type="translate" values="660 0; 660 0; 120 0; 120 0" keyTimes="0; 0.6842; 0.7579; 1" dur="95s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="660 0; 660 0; 120 0; 120 0" keyTimes="0; 0.7357; 0.7857; 1" dur="140s" repeatCount="indefinite"/>
 <g transform="translate(168,0) scale(-1,1)"><use href="#part_play"/></g>
 </g>
 </g>
 
 <g opacity="0">
-<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.7579;0.8211" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.7857;0.8429" dur="140s" calcMode="discrete" repeatCount="indefinite"/>
 <g transform="translate(120,0)">
 
 <g transform="translate(144,0) scale(-1,1)"><use href="#part_lick"/></g>
@@ -1640,23 +1640,23 @@
 </g>
 
 <g opacity="0">
-<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.8211;0.8632" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.8429;0.8714" dur="140s" calcMode="discrete" repeatCount="indefinite"/>
 <g>
-<animateTransform attributeName="transform" type="translate" values="120 0; 120 0; 560 0; 560 0" keyTimes="0; 0.8211; 0.8632; 1" dur="95s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="120 0; 120 0; 560 0; 560 0" keyTimes="0; 0.8429; 0.8714; 1" dur="140s" repeatCount="indefinite"/>
 <g transform="translate(-16,0)"><use href="#part_run"/></g>
 </g>
 </g>
 
 <g opacity="0">
-<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.8632;0.9263" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.8714;0.9143" dur="140s" calcMode="discrete" repeatCount="indefinite"/>
 <g>
-<animateTransform attributeName="transform" type="translate" values="560 0; 560 0; 340 0; 340 0" keyTimes="0; 0.8632; 0.9263; 1" dur="95s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="560 0; 560 0; 340 0; 340 0" keyTimes="0; 0.8714; 0.9143; 1" dur="140s" repeatCount="indefinite"/>
 <g transform="translate(168,0) scale(-1,1)"><use href="#part_walk"/></g>
 </g>
 </g>
 
 <g opacity="0">
-<animate attributeName="opacity" values="0;1" keyTimes="0;0.9263" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1" keyTimes="0;0.9143" dur="140s" calcMode="discrete" repeatCount="indefinite"/>
 <g transform="translate(340,0)">
 
 <g transform="translate(184,0) scale(-1,1)"><use href="#part_rest"/></g>
