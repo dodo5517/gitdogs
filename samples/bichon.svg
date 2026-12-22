@@ -1,5 +1,285 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 120" width="880" height="120">
 <defs>
+<g id="part_sleep">
+<g transform="translate(-370,50)">
+
+  <!-- 솜뭉치처럼 동그랗게 말려 잠든 비숑 / 투명 배경 / SMIL 전용 -->
+  <!-- 6px 격자 기반: 모든 rect 좌표와 크기는 6의 배수, 발바닥 y=66 기준으로 그림 -->
+  <!-- 3초 주기로 숨쉬며 등이 부풀고 Zzz가 떠오름 -->
+  <!-- 팔레트: 화이트 #F7F1E8 / 음영 #DCCFBC / 비스킷 귀 #E8D2AE / 눈코 #2B211D / 혀 #E8899A / 볼터치 #F4B9B2 -->
+
+  <g transform="translate(340, 0)">
+    <ellipse cx="90" cy="70" rx="60" ry="4" fill="#000000" opacity="0.12"/>
+    <rect x="36" y="36" width="12" height="6" fill="#F7F1E8"/> <!-- 몸에 붙인 꼬리 -->
+    <rect x="30" y="42" width="18" height="12" fill="#F7F1E8"/>
+    <rect x="30" y="54" width="12" height="6" fill="#DCCFBC"/>
+    <rect x="48" y="36" width="54" height="6" fill="#F7F1E8"/> <!-- 동그랗게 만 등 -->
+    <rect x="42" y="42" width="66" height="18" fill="#F7F1E8"/>
+    <rect x="42" y="60" width="66" height="6" fill="#DCCFBC"/> <!-- 바닥 닿는 음영 -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="3s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="54" y="30" width="42" height="6" fill="#F7F1E8"/> <!-- 숨 들이쉴 때 부푸는 등 -->
+    </g>
+    <rect x="138" y="60" width="18" height="6" fill="#F7F1E8"/> <!-- 턱 밑에 괸 앞발 -->
+    <rect x="102" y="24" width="24" height="6" fill="#F7F1E8"/> <!-- 정수리 솜뭉치 -->
+    <rect x="96" y="30" width="36" height="6" fill="#F7F1E8"/>
+    <rect x="90" y="36" width="48" height="24" fill="#F7F1E8"/> <!-- 동그란 솜사탕 두상 -->
+    <rect x="90" y="42" width="6" height="18" fill="#DCCFBC"/> <!-- 뒤통수 음영 (몸통과 구분) -->
+    <rect x="96" y="60" width="36" height="6" fill="#DCCFBC"/> <!-- 턱 아래 솜털 음영 -->
+    <rect x="138" y="42" width="12" height="12" fill="#F7F1E8"/> <!-- 짧고 보송한 주둥이 -->
+    <rect x="138" y="54" width="6" height="6" fill="#F7F1E8"/> <!-- 수염 솜털 -->
+    <rect x="144" y="42" width="6" height="6" fill="#2B211D"/> <!-- 까만 코 -->
+    <rect x="126" y="42" width="6" height="6" fill="#B9A68C"/> <!-- 감은 눈 -->
+    <rect x="126" y="54" width="6" height="6" fill="#F4B9B2"/> <!-- 볼터치 -->
+    <rect x="96" y="42" width="12" height="18" fill="#E8D2AE"/> <!-- 솜털에 반쯤 묻힌 처진 귀 -->
+    <rect x="102" y="60" width="6" height="6" fill="#E8D2AE"/>
+    <!-- 몽글몽글 떠오르는 Zzz -->
+    <g transform="translate(144, 0)">
+      <g transform="translate(0, 0)" opacity="0">
+        <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.2;0.6;1" dur="3s" begin="0s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0 0; -6 -24" dur="3s" begin="0s" repeatCount="indefinite"/>
+        <rect x="6" y="0" width="12" height="6" fill="#8C7B68"/>
+        <rect x="6" y="6" width="6" height="6" fill="#8C7B68"/>
+        <rect x="0" y="12" width="12" height="6" fill="#8C7B68"/>
+      </g>
+      <g transform="translate(18, -12)" opacity="0">
+        <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.2;0.6;1" dur="3s" begin="1s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="18 -12; 12 -36" dur="3s" begin="1s" repeatCount="indefinite"/>
+        <rect x="6" y="0" width="12" height="6" fill="#8C7B68"/>
+        <rect x="6" y="6" width="6" height="6" fill="#8C7B68"/>
+        <rect x="0" y="12" width="12" height="6" fill="#8C7B68"/>
+      </g>
+      <g transform="translate(36, -24)" opacity="0">
+        <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.2;0.6;1" dur="3s" begin="2s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="36 -24; 30 -48" dur="3s" begin="2s" repeatCount="indefinite"/>
+        <rect x="6" y="0" width="18" height="6" fill="#8C7B68"/>
+        <rect x="12" y="6" width="6" height="6" fill="#8C7B68"/>
+        <rect x="6" y="12" width="6" height="6" fill="#8C7B68"/>
+        <rect x="0" y="18" width="18" height="6" fill="#8C7B68"/>
+      </g>
+    </g>
+  </g>
+
+</g>
+
+</g>
+<g id="part_doze">
+<g transform="translate(-332,14)">
+
+  <!-- 앉은 채로 꾸벅꾸벅 조는 비숑 / 투명 배경 / SMIL 전용 -->
+  <!-- 6px 격자 기반: 모든 rect 좌표와 크기는 6의 배수, 발바닥 y=66 기준으로 그림 -->
+  <!-- 4초 주기: 고개가 천천히 떨어지다가 번쩍 들고 다시 감김 -->
+  <!-- 팔레트: 화이트 #F7F1E8 / 음영 #DCCFBC / 비스킷 귀 #E8D2AE / 눈코 #2B211D / 혀 #E8899A / 볼터치 #F4B9B2 -->
+
+  <g transform="translate(320, 36)">
+    <ellipse cx="63" cy="70" rx="51" ry="4" fill="#000000" opacity="0.12"/>
+    <rect x="18" y="42" width="18" height="6" fill="#F7F1E8"/> <!-- 몽글몽글 말린 깃털 꼬리 -->
+    <rect x="12" y="48" width="24" height="6" fill="#F7F1E8"/>
+    <rect x="18" y="54" width="12" height="6" fill="#DCCFBC"/>
+    <rect x="36" y="30" width="30" height="6" fill="#F7F1E8"/> <!-- 앉은 엉덩이 윗선 -->
+    <rect x="30" y="36" width="42" height="24" fill="#F7F1E8"/> <!-- 동그란 엉덩이 -->
+    <rect x="30" y="60" width="42" height="6" fill="#DCCFBC"/> <!-- 바닥에 닿은 엉덩이 음영 -->
+    <rect x="66" y="60" width="18" height="6" fill="#F7F1E8"/> <!-- 접은 뒷발 -->
+    <rect x="60" y="18" width="30" height="42" fill="#F7F1E8"/> <!-- 꼿꼿이 세운 가슴 솜털 -->
+    <rect x="60" y="54" width="6" height="6" fill="#DCCFBC"/> <!-- 허벅지 경계 -->
+    <rect x="72" y="42" width="12" height="24" fill="#DCCFBC"/> <!-- 앞다리 (배경) -->
+    <rect x="78" y="42" width="12" height="24" fill="#F7F1E8"/> <!-- 앞다리 (전경) -->
+    <!-- 머리: 꾸벅꾸벅 -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 2; 0 4; 0 6; 0 0" keyTimes="0; 0.25; 0.5; 0.65; 0.8" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+      <!-- 조는 얼굴 -->
+      <g>
+        <animate attributeName="opacity" values="1;0;1;1" keyTimes="0;0.8;0.9;1" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="66" y="-18" width="24" height="6" fill="#F7F1E8"/> <!-- 정수리 솜뭉치 -->
+        <rect x="60" y="-12" width="36" height="6" fill="#F7F1E8"/>
+        <rect x="54" y="-6" width="48" height="24" fill="#F7F1E8"/> <!-- 동그란 솜사탕 두상 -->
+        <rect x="54" y="0" width="6" height="18" fill="#DCCFBC"/> <!-- 뒤통수 음영 (몸통과 구분) -->
+        <rect x="60" y="18" width="36" height="6" fill="#DCCFBC"/> <!-- 턱 아래 솜털 음영 -->
+        <rect x="102" y="0" width="12" height="12" fill="#F7F1E8"/> <!-- 짧고 보송한 주둥이 -->
+        <rect x="102" y="12" width="6" height="6" fill="#F7F1E8"/> <!-- 수염 솜털 -->
+        <rect x="108" y="0" width="6" height="6" fill="#2B211D"/> <!-- 까만 코 -->
+        <rect x="90" y="0" width="6" height="6" fill="#B9A68C"/> <!-- 감은 눈 -->
+        <rect x="90" y="12" width="6" height="6" fill="#F4B9B2"/> <!-- 볼터치 -->
+        <rect x="60" y="0" width="12" height="18" fill="#E8D2AE"/> <!-- 솜털에 반쯤 묻힌 처진 귀 -->
+        <rect x="66" y="18" width="6" height="6" fill="#E8D2AE"/>
+      </g>
+      <!-- 번쩍 깬 얼굴 -->
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.8;0.9;1" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="66" y="-18" width="24" height="6" fill="#F7F1E8"/> <!-- 정수리 솜뭉치 -->
+        <rect x="60" y="-12" width="36" height="6" fill="#F7F1E8"/>
+        <rect x="54" y="-6" width="48" height="24" fill="#F7F1E8"/> <!-- 동그란 솜사탕 두상 -->
+        <rect x="54" y="0" width="6" height="18" fill="#DCCFBC"/> <!-- 뒤통수 음영 (몸통과 구분) -->
+        <rect x="60" y="18" width="36" height="6" fill="#DCCFBC"/> <!-- 턱 아래 솜털 음영 -->
+        <rect x="102" y="0" width="12" height="12" fill="#F7F1E8"/> <!-- 짧고 보송한 주둥이 -->
+        <rect x="102" y="12" width="6" height="6" fill="#F7F1E8"/> <!-- 수염 솜털 -->
+        <rect x="108" y="0" width="6" height="6" fill="#2B211D"/> <!-- 까만 코 -->
+        <rect x="90" y="0" width="6" height="6" fill="#2B211D"/> <!-- 동그란 눈 -->
+        <rect x="90" y="12" width="6" height="6" fill="#F4B9B2"/> <!-- 볼터치 -->
+        <rect x="60" y="0" width="12" height="18" fill="#E8D2AE"/> <!-- 솜털에 반쯤 묻힌 처진 귀 -->
+        <rect x="66" y="18" width="6" height="6" fill="#E8D2AE"/>
+      </g>
+    </g>
+    <!-- 작은 z -->
+    <g transform="translate(114, -18)" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.3;0.8" dur="4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="114 -18; 108 -30" dur="4s" repeatCount="indefinite"/>
+      <rect x="6" y="0" width="12" height="6" fill="#8C7B68"/>
+      <rect x="6" y="6" width="6" height="6" fill="#8C7B68"/>
+      <rect x="0" y="12" width="12" height="6" fill="#8C7B68"/>
+    </g>
+  </g>
+
+</g>
+
+</g>
+<g id="part_stretch">
+<g transform="translate(-52,44)">
+
+  <!-- 앞으로 쭉 기지개를 켜며 하품하는 비숑 / 투명 배경 / SMIL 전용 -->
+  <!-- 6px 격자 기반: 모든 rect 좌표와 크기는 6의 배수, 발바닥 y=66 기준으로 그림 -->
+  <!-- 4초 주기: 서기(0~1.2s) → 기지개+하품(1.2~3s) → 서기 -->
+  <!-- 팔레트: 화이트 #F7F1E8 / 음영 #DCCFBC / 비스킷 귀 #E8D2AE / 눈코 #2B211D / 혀 #E8899A / 볼터치 #F4B9B2 -->
+
+  <g transform="translate(40, 6)">
+    <!-- 선 자세 -->
+    <g>
+      <animate attributeName="opacity" values="1;0;1;1" keyTimes="0;0.3;0.75;1" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+      <ellipse cx="84" cy="70" rx="66" ry="4" fill="#000000" opacity="0.12"/>
+      <rect x="54" y="48" width="12" height="18" fill="#DCCFBC"/> <!-- 뒷다리 (배경) -->
+      <rect x="96" y="48" width="12" height="18" fill="#DCCFBC"/> <!-- 앞다리 (배경) -->
+      <rect x="42" y="48" width="12" height="18" fill="#F7F1E8"/> <!-- 뒷다리 (전경) -->
+      <rect x="84" y="48" width="12" height="18" fill="#F7F1E8"/> <!-- 앞다리 (전경) -->
+      <rect x="42" y="24" width="54" height="6" fill="#F7F1E8"/> <!-- 둥근 등선 -->
+      <rect x="36" y="30" width="66" height="12" fill="#F7F1E8"/> <!-- 포동포동한 몸통 -->
+      <rect x="42" y="42" width="54" height="6" fill="#DCCFBC"/> <!-- 배 아래 솜털 음영 -->
+      <rect x="102" y="36" width="6" height="12" fill="#F7F1E8"/> <!-- 앞가슴 솜털 -->
+      <rect x="30" y="6" width="18" height="6" fill="#F7F1E8"/> <!-- 몽글몽글 말린 깃털 꼬리 -->
+      <rect x="24" y="12" width="24" height="6" fill="#F7F1E8"/>
+      <rect x="30" y="18" width="12" height="6" fill="#DCCFBC"/>
+      <rect x="42" y="18" width="6" height="6" fill="#F7F1E8"/>
+      <rect x="102" y="-6" width="24" height="6" fill="#F7F1E8"/> <!-- 정수리 솜뭉치 -->
+      <rect x="96" y="0" width="36" height="6" fill="#F7F1E8"/>
+      <rect x="90" y="6" width="48" height="24" fill="#F7F1E8"/> <!-- 동그란 솜사탕 두상 -->
+      <rect x="90" y="12" width="6" height="18" fill="#DCCFBC"/> <!-- 뒤통수 음영 (몸통과 구분) -->
+      <rect x="96" y="30" width="36" height="6" fill="#DCCFBC"/> <!-- 턱 아래 솜털 음영 -->
+      <rect x="138" y="12" width="12" height="12" fill="#F7F1E8"/> <!-- 짧고 보송한 주둥이 -->
+      <rect x="138" y="24" width="6" height="6" fill="#F7F1E8"/> <!-- 수염 솜털 -->
+      <rect x="144" y="12" width="6" height="6" fill="#2B211D"/> <!-- 까만 코 -->
+      <rect x="126" y="12" width="6" height="6" fill="#2B211D"/> <!-- 동그란 눈 -->
+      <rect x="126" y="24" width="6" height="6" fill="#F4B9B2"/> <!-- 볼터치 -->
+      <rect x="96" y="12" width="12" height="18" fill="#E8D2AE"/> <!-- 솜털에 반쯤 묻힌 처진 귀 -->
+      <rect x="102" y="30" width="6" height="6" fill="#E8D2AE"/>
+    </g>
+    <!-- 기지개 자세 -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.3;0.75;1" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+      <ellipse cx="87" cy="70" rx="75" ry="4" fill="#000000" opacity="0.12"/>
+      <rect x="54" y="36" width="12" height="30" fill="#DCCFBC"/> <!-- 쭉 편 뒷다리 (배경) -->
+      <rect x="42" y="12" width="24" height="6" fill="#F7F1E8"/> <!-- 번쩍 든 엉덩이 -->
+      <rect x="36" y="18" width="36" height="18" fill="#F7F1E8"/>
+      <rect x="42" y="36" width="12" height="30" fill="#F7F1E8"/> <!-- 쭉 편 뒷다리 (전경) -->
+      <rect x="60" y="30" width="30" height="12" fill="#F7F1E8"/> <!-- 아래로 기울어진 등 -->
+      <rect x="60" y="42" width="24" height="6" fill="#DCCFBC"/> <!-- 배 음영 -->
+      <rect x="78" y="36" width="30" height="18" fill="#F7F1E8"/> <!-- 낮춘 가슴 -->
+      <rect x="90" y="54" width="42" height="12" fill="#F7F1E8"/> <!-- 바닥에 쭉 뻗은 앞발 -->
+      <rect x="126" y="60" width="6" height="6" fill="#DCCFBC"/> <!-- 발끝 -->
+      <rect x="18" y="6" width="18" height="6" fill="#F7F1E8"/> <!-- 몽글몽글 말린 깃털 꼬리 -->
+      <rect x="12" y="12" width="24" height="6" fill="#F7F1E8"/>
+      <rect x="18" y="18" width="12" height="6" fill="#DCCFBC"/>
+      <rect x="30" y="18" width="6" height="6" fill="#F7F1E8"/>
+      <rect x="114" y="12" width="24" height="6" fill="#F7F1E8"/> <!-- 정수리 솜뭉치 -->
+      <rect x="108" y="18" width="36" height="6" fill="#F7F1E8"/>
+      <rect x="102" y="24" width="48" height="24" fill="#F7F1E8"/> <!-- 동그란 솜사탕 두상 -->
+      <rect x="102" y="30" width="6" height="18" fill="#DCCFBC"/> <!-- 뒤통수 음영 (몸통과 구분) -->
+      <rect x="108" y="48" width="36" height="6" fill="#DCCFBC"/> <!-- 턱 아래 솜털 음영 -->
+      <rect x="150" y="30" width="12" height="12" fill="#F7F1E8"/> <!-- 짧고 보송한 주둥이 -->
+      <rect x="150" y="42" width="6" height="6" fill="#F7F1E8"/> <!-- 수염 솜털 -->
+      <rect x="156" y="30" width="6" height="6" fill="#2B211D"/> <!-- 까만 코 -->
+      <rect x="138" y="30" width="6" height="6" fill="#B9A68C"/> <!-- 감은 눈 -->
+      <rect x="138" y="42" width="6" height="6" fill="#F4B9B2"/> <!-- 볼터치 -->
+      <rect x="150" y="42" width="12" height="6" fill="#7A3B44"/> <!-- 벌린 입 -->
+      <rect x="150" y="42" width="6" height="6" fill="#E8899A"/>
+      <rect x="150" y="48" width="12" height="6" fill="#F7F1E8"/> <!-- 아래턱 -->
+      <rect x="108" y="30" width="12" height="18" fill="#E8D2AE"/> <!-- 솜털에 반쯤 묻힌 처진 귀 -->
+      <rect x="114" y="48" width="6" height="6" fill="#E8D2AE"/>
+    </g>
+  </g>
+
+</g>
+
+</g>
+<g id="part_shake">
+<g transform="translate(-46,38)">
+
+  <!-- 부르르 몸을 터는 비숑 / 투명 배경 / SMIL 전용 -->
+  <!-- 6px 격자 기반: 모든 rect 좌표와 크기는 6의 배수, 발바닥 y=66 기준으로 그림 -->
+  <!-- 4초 주기: 1.2~2.3초 동안 좌우로 격하게 털고 솜털이 날림, 털 때는 눈을 질끈 -->
+  <!-- 팔레트: 화이트 #F7F1E8 / 음영 #DCCFBC / 비스킷 귀 #E8D2AE / 눈코 #2B211D / 혀 #E8899A / 볼터치 #F4B9B2 -->
+
+  <g transform="translate(40, 12)">
+    <ellipse cx="84" cy="70" rx="66" ry="4" fill="#000000" opacity="0.12"/>
+    <rect x="54" y="48" width="12" height="18" fill="#DCCFBC"/> <!-- 뒷다리 (배경) -->
+    <rect x="96" y="48" width="12" height="18" fill="#DCCFBC"/> <!-- 앞다리 (배경) -->
+    <rect x="42" y="48" width="12" height="18" fill="#F7F1E8"/> <!-- 뒷다리 (전경) -->
+    <rect x="84" y="48" width="12" height="18" fill="#F7F1E8"/> <!-- 앞다리 (전경) -->
+    <!-- 몸통+머리 부르르 -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; -4 0; 4 0; -4 0; 4 0; -4 0; 4 0; -4 0; 0 0; 0 0" keyTimes="0; 0.3; 0.34; 0.38; 0.42; 0.46; 0.5; 0.54; 0.58; 1" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="42" y="24" width="54" height="6" fill="#F7F1E8"/> <!-- 둥근 등선 -->
+      <rect x="36" y="30" width="66" height="12" fill="#F7F1E8"/> <!-- 포동포동한 몸통 -->
+      <rect x="42" y="42" width="54" height="6" fill="#DCCFBC"/> <!-- 배 아래 솜털 음영 -->
+      <rect x="102" y="36" width="6" height="12" fill="#F7F1E8"/> <!-- 앞가슴 솜털 -->
+      <rect x="30" y="6" width="18" height="6" fill="#F7F1E8"/> <!-- 몽글몽글 말린 깃털 꼬리 -->
+      <rect x="24" y="12" width="24" height="6" fill="#F7F1E8"/>
+      <rect x="30" y="18" width="12" height="6" fill="#DCCFBC"/>
+      <rect x="42" y="18" width="6" height="6" fill="#F7F1E8"/>
+      <rect x="102" y="-6" width="24" height="6" fill="#F7F1E8"/> <!-- 정수리 솜뭉치 -->
+      <rect x="96" y="0" width="36" height="6" fill="#F7F1E8"/>
+      <rect x="90" y="6" width="48" height="24" fill="#F7F1E8"/> <!-- 동그란 솜사탕 두상 -->
+      <rect x="90" y="12" width="6" height="18" fill="#DCCFBC"/> <!-- 뒤통수 음영 (몸통과 구분) -->
+      <rect x="96" y="30" width="36" height="6" fill="#DCCFBC"/> <!-- 턱 아래 솜털 음영 -->
+      <rect x="138" y="12" width="12" height="12" fill="#F7F1E8"/> <!-- 짧고 보송한 주둥이 -->
+      <rect x="138" y="24" width="6" height="6" fill="#F7F1E8"/> <!-- 수염 솜털 -->
+      <rect x="144" y="12" width="6" height="6" fill="#2B211D"/> <!-- 까만 코 -->
+      <rect x="126" y="24" width="6" height="6" fill="#F4B9B2"/> <!-- 볼터치 -->
+      <!-- 평소 -->
+      <g>
+        <animate attributeName="opacity" values="1;0;1;1" keyTimes="0;0.3;0.58;1" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="126" y="12" width="6" height="6" fill="#2B211D"/>
+        <rect x="96" y="12" width="12" height="18" fill="#E8D2AE"/> <!-- 솜털에 반쯤 묻힌 처진 귀 -->
+        <rect x="102" y="30" width="6" height="6" fill="#E8D2AE"/>
+      </g>
+      <!-- 터는 중 -->
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.3;0.58;1" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="126" y="12" width="6" height="6" fill="#B9A68C"/>
+        <rect x="90" y="6" width="18" height="6" fill="#E8D2AE"/> <!-- 뒤로 펄럭이는 귀 -->
+        <rect x="84" y="12" width="12" height="6" fill="#E8D2AE"/>
+      </g>
+    </g>
+    <g>
+      <animate attributeName="opacity" values="1;0;0;1;1" keyTimes="0;0.34;0.46;0.62;1" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;0;0;0" keyTimes="0;0.34;0.46;0.62;1" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="18" y="30" width="6" height="6" fill="#DCCFBC"/> <!-- 날리는 솜털 -->
+      <rect x="150" y="0" width="6" height="6" fill="#DCCFBC"/>
+      <rect x="66" y="12" width="6" height="6" fill="#DCCFBC"/>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.34;0.46;0.62;1" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="6" y="18" width="6" height="6" fill="#DCCFBC"/> <!-- 더 멀리 날리는 솜털 -->
+      <rect x="162" y="-6" width="6" height="6" fill="#DCCFBC"/>
+      <rect x="78" y="6" width="6" height="6" fill="#DCCFBC"/>
+      <rect x="12" y="48" width="6" height="6" fill="#DCCFBC"/>
+    </g>
+  </g>
+
+</g>
+
+</g>
 <g id="part_walk">
 <g transform="translate(-18,44)">
 
@@ -65,6 +345,451 @@
         <rect x="96" y="48" width="12" height="18" fill="#DCCFBC"/> <!-- 앞다리 (배경) -->
         <rect x="42" y="48" width="12" height="18" fill="#F7F1E8"/> <!-- 뒷다리 (전경) -->
         <rect x="84" y="48" width="12" height="12" fill="#F7F1E8"/> <!-- 앞다리 (전경) -->
+      </g>
+    </g>
+  </g>
+
+</g>
+
+</g>
+<g id="part_sniff">
+<g transform="translate(-18,44)">
+
+  <!-- 고개를 숙이고 킁킁 냄새 맡으며 걷는 비숑 / 투명 배경 / SMIL 전용 -->
+  <!-- 6px 격자 기반: 모든 rect 좌표와 크기는 6의 배수, 발바닥 y=66 기준으로 그림 -->
+  <!-- 0.8초 느린 걸음, 0.4초 코 씰룩 + 킁킁 효과 -->
+  <!-- 팔레트: 화이트 #F7F1E8 / 음영 #DCCFBC / 비스킷 귀 #E8D2AE / 눈코 #2B211D / 혀 #E8899A / 볼터치 #F4B9B2 -->
+
+  <g transform="translate(0, 6)">
+    <!-- 화면을 가로지르는 이동 (합성 시 제거됨) -->
+    <g>
+      
+      <ellipse cx="87" cy="70" rx="69" ry="4" fill="#000000" opacity="0.12"/>
+      <!-- 몸통 그룹: 느린 들썩임 -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0; 0 2; 0 0" keyTimes="0; 0.5; 1" dur="0.8s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="42" y="24" width="54" height="6" fill="#F7F1E8"/> <!-- 둥근 등선 -->
+        <rect x="36" y="30" width="66" height="12" fill="#F7F1E8"/> <!-- 포동포동한 몸통 -->
+        <rect x="42" y="42" width="54" height="6" fill="#DCCFBC"/> <!-- 배 아래 솜털 음영 -->
+        <rect x="102" y="36" width="6" height="12" fill="#F7F1E8"/> <!-- 앞가슴 솜털 -->
+        <g>
+          <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="0.8s" calcMode="discrete" repeatCount="indefinite"/>
+          <rect x="30" y="6" width="18" height="6" fill="#F7F1E8"/> <!-- 몽글몽글 말린 깃털 꼬리 -->
+          <rect x="24" y="12" width="24" height="6" fill="#F7F1E8"/>
+          <rect x="30" y="18" width="12" height="6" fill="#DCCFBC"/>
+          <rect x="42" y="18" width="6" height="6" fill="#F7F1E8"/>
+        </g>
+        <g opacity="0">
+          <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="0.8s" calcMode="discrete" repeatCount="indefinite"/>
+          <rect x="24" y="12" width="18" height="6" fill="#F7F1E8"/> <!-- 몽글몽글 말린 깃털 꼬리 -->
+          <rect x="18" y="18" width="24" height="6" fill="#F7F1E8"/>
+          <rect x="24" y="24" width="12" height="6" fill="#DCCFBC"/>
+          <rect x="36" y="24" width="6" height="6" fill="#F7F1E8"/>
+        </g>
+        <rect x="108" y="18" width="24" height="6" fill="#F7F1E8"/> <!-- 정수리 솜뭉치 -->
+        <rect x="102" y="24" width="36" height="6" fill="#F7F1E8"/>
+        <rect x="96" y="30" width="48" height="24" fill="#F7F1E8"/> <!-- 동그란 솜사탕 두상 -->
+        <rect x="96" y="36" width="6" height="18" fill="#DCCFBC"/> <!-- 뒤통수 음영 (몸통과 구분) -->
+        <rect x="102" y="54" width="36" height="6" fill="#DCCFBC"/> <!-- 턱 아래 솜털 음영 -->
+        <rect x="144" y="36" width="12" height="12" fill="#F7F1E8"/> <!-- 짧고 보송한 주둥이 -->
+        <rect x="144" y="48" width="6" height="6" fill="#F7F1E8"/> <!-- 수염 솜털 -->
+        <rect x="150" y="36" width="6" height="6" fill="#2B211D"/> <!-- 까만 코 -->
+        <rect x="132" y="36" width="6" height="6" fill="#2B211D"/> <!-- 동그란 눈 -->
+        <rect x="132" y="48" width="6" height="6" fill="#F4B9B2"/> <!-- 볼터치 -->
+        <rect x="102" y="36" width="12" height="18" fill="#E8D2AE"/> <!-- 솜털에 반쯤 묻힌 처진 귀 -->
+        <rect x="108" y="54" width="6" height="6" fill="#E8D2AE"/>
+        <g>
+          <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="0.4s" calcMode="discrete" repeatCount="indefinite"/>
+          <rect x="162" y="42" width="6" height="6" fill="#DCCFBC"/> <!-- 킁킁 -->
+        </g>
+        <g opacity="0">
+          <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="0.4s" calcMode="discrete" repeatCount="indefinite"/>
+          <rect x="168" y="36" width="6" height="6" fill="#DCCFBC"/> <!-- 킁킁 -->
+        </g>
+      </g>
+      <!-- 걸음 프레임 A: 앞(전경)·뒤(배경) 딛기 -->
+      <g>
+        <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="0.8s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="54" y="48" width="12" height="18" fill="#DCCFBC"/> <!-- 뒷다리 (배경) -->
+        <rect x="96" y="48" width="12" height="12" fill="#DCCFBC"/> <!-- 앞다리 (배경) -->
+        <rect x="42" y="48" width="12" height="12" fill="#F7F1E8"/> <!-- 뒷다리 (전경) -->
+        <rect x="84" y="48" width="12" height="18" fill="#F7F1E8"/> <!-- 앞다리 (전경) -->
+      </g>
+      <!-- 걸음 프레임 B: 뒤(전경)·앞(배경) 딛기 -->
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="0.8s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="54" y="48" width="12" height="12" fill="#DCCFBC"/> <!-- 뒷다리 (배경) -->
+        <rect x="96" y="48" width="12" height="18" fill="#DCCFBC"/> <!-- 앞다리 (배경) -->
+        <rect x="42" y="48" width="12" height="18" fill="#F7F1E8"/> <!-- 뒷다리 (전경) -->
+        <rect x="84" y="48" width="12" height="12" fill="#F7F1E8"/> <!-- 앞다리 (전경) -->
+      </g>
+    </g>
+  </g>
+
+</g>
+
+</g>
+<g id="part_observe">
+<g transform="translate(-352,8)">
+
+  <!-- 앉아서 날아다니는 나비를 구경하는 비숑 (observe) / 투명 배경 / SMIL 전용 -->
+  <!-- 6px 격자 기반: 모든 rect 좌표와 크기는 6의 배수, 발바닥 y=66 기준으로 그림 -->
+  <!-- 나비는 0.2초로 날갯짓하며 4초 동안 코앞을 맴돌고, 비숑은 고개를 들었다 내렸다 따라 봄 -->
+  <!-- 팔레트: 화이트 #F7F1E8 / 음영 #DCCFBC / 비스킷 귀 #E8D2AE / 눈코 #2B211D / 혀 #E8899A / 볼터치 #F4B9B2 -->
+
+  <g transform="translate(340, 42)">
+    <ellipse cx="63" cy="70" rx="51" ry="4" fill="#000000" opacity="0.12"/>
+    <g>
+      <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="1.6s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="18" y="42" width="18" height="6" fill="#F7F1E8"/> <!-- 몽글몽글 말린 깃털 꼬리 -->
+      <rect x="12" y="48" width="24" height="6" fill="#F7F1E8"/>
+      <rect x="18" y="54" width="12" height="6" fill="#DCCFBC"/>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="1.6s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="18" y="36" width="18" height="6" fill="#F7F1E8"/> <!-- 몽글몽글 말린 깃털 꼬리 -->
+      <rect x="12" y="42" width="24" height="6" fill="#F7F1E8"/>
+      <rect x="18" y="48" width="12" height="6" fill="#DCCFBC"/>
+    </g>
+    <rect x="36" y="30" width="30" height="6" fill="#F7F1E8"/> <!-- 앉은 엉덩이 윗선 -->
+    <rect x="30" y="36" width="42" height="24" fill="#F7F1E8"/> <!-- 동그란 엉덩이 -->
+    <rect x="30" y="60" width="42" height="6" fill="#DCCFBC"/> <!-- 바닥에 닿은 엉덩이 음영 -->
+    <rect x="66" y="60" width="18" height="6" fill="#F7F1E8"/> <!-- 접은 뒷발 -->
+    <rect x="60" y="18" width="30" height="42" fill="#F7F1E8"/> <!-- 꼿꼿이 세운 가슴 솜털 -->
+    <rect x="60" y="54" width="6" height="6" fill="#DCCFBC"/> <!-- 허벅지 경계 -->
+    <rect x="72" y="42" width="12" height="24" fill="#DCCFBC"/> <!-- 앞다리 (배경) -->
+    <rect x="78" y="42" width="12" height="24" fill="#F7F1E8"/> <!-- 앞다리 (전경) -->
+    <!-- 고개 들어 보기 -->
+    <g>
+      <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="66" y="-18" width="24" height="6" fill="#F7F1E8"/> <!-- 정수리 솜뭉치 -->
+      <rect x="60" y="-12" width="36" height="6" fill="#F7F1E8"/>
+      <rect x="54" y="-6" width="48" height="24" fill="#F7F1E8"/> <!-- 동그란 솜사탕 두상 -->
+      <rect x="54" y="0" width="6" height="18" fill="#DCCFBC"/> <!-- 뒤통수 음영 (몸통과 구분) -->
+      <rect x="60" y="18" width="36" height="6" fill="#DCCFBC"/> <!-- 턱 아래 솜털 음영 -->
+      <rect x="102" y="-6" width="12" height="12" fill="#F7F1E8"/> <!-- 짧고 보송한 주둥이 -->
+      <rect x="102" y="6" width="6" height="6" fill="#F7F1E8"/> <!-- 수염 솜털 -->
+      <rect x="108" y="-6" width="6" height="6" fill="#2B211D"/> <!-- 까만 코 -->
+      <rect x="90" y="-6" width="6" height="6" fill="#2B211D"/> <!-- 동그란 눈 -->
+      <rect x="90" y="12" width="6" height="6" fill="#F4B9B2"/> <!-- 볼터치 -->
+      <rect x="60" y="0" width="12" height="18" fill="#E8D2AE"/> <!-- 솜털에 반쯤 묻힌 처진 귀 -->
+      <rect x="66" y="18" width="6" height="6" fill="#E8D2AE"/>
+    </g>
+    <!-- 앞을 보기 -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="66" y="-18" width="24" height="6" fill="#F7F1E8"/> <!-- 정수리 솜뭉치 -->
+      <rect x="60" y="-12" width="36" height="6" fill="#F7F1E8"/>
+      <rect x="54" y="-6" width="48" height="24" fill="#F7F1E8"/> <!-- 동그란 솜사탕 두상 -->
+      <rect x="54" y="0" width="6" height="18" fill="#DCCFBC"/> <!-- 뒤통수 음영 (몸통과 구분) -->
+      <rect x="60" y="18" width="36" height="6" fill="#DCCFBC"/> <!-- 턱 아래 솜털 음영 -->
+      <rect x="102" y="0" width="12" height="12" fill="#F7F1E8"/> <!-- 짧고 보송한 주둥이 -->
+      <rect x="102" y="12" width="6" height="6" fill="#F7F1E8"/> <!-- 수염 솜털 -->
+      <rect x="108" y="0" width="6" height="6" fill="#2B211D"/> <!-- 까만 코 -->
+      <rect x="90" y="0" width="6" height="6" fill="#2B211D"/> <!-- 동그란 눈 -->
+      <rect x="90" y="12" width="6" height="6" fill="#F4B9B2"/> <!-- 볼터치 -->
+      <rect x="60" y="0" width="12" height="18" fill="#E8D2AE"/> <!-- 솜털에 반쯤 묻힌 처진 귀 -->
+      <rect x="66" y="18" width="6" height="6" fill="#E8D2AE"/>
+    </g>
+    <!-- 맴도는 나비 -->
+    <g transform="translate(126, -24)">
+      <animateTransform attributeName="transform" type="translate" values="126 -24; 114 -30; 102 -36; 120 -30; 138 -12; 144 -18; 126 -24" keyTimes="0; 0.15; 0.3; 0.45; 0.65; 0.85; 1" dur="4s" repeatCount="indefinite"/>
+      <g>
+        <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="0.2s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="6" y="6" width="6" height="12" fill="#2B211D"/> <!-- 나비 몸통 -->
+        <rect x="0" y="0" width="6" height="6" fill="#F2B33D"/> <!-- 팔랑이는 날개 -->
+        <rect x="12" y="0" width="6" height="6" fill="#F2B33D"/>
+        <rect x="0" y="6" width="6" height="6" fill="#F7D27A"/>
+        <rect x="12" y="6" width="6" height="6" fill="#F7D27A"/>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="0.2s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="6" y="6" width="6" height="12" fill="#2B211D"/> <!-- 나비 몸통 -->
+        <rect x="0" y="12" width="6" height="6" fill="#F2B33D"/> <!-- 접은 날개 -->
+        <rect x="12" y="12" width="6" height="6" fill="#F2B33D"/>
+      </g>
+    </g>
+  </g>
+
+</g>
+
+</g>
+<g id="part_react">
+<g transform="translate(-378,38)">
+
+  <!-- 신나서 제자리에서 빙글빙글 도는 비숑 (react) / 투명 배경 / SMIL 전용 -->
+  <!-- 6px 격자 기반: 모든 rect 좌표와 크기는 6의 배수, 발바닥 y=66 기준으로 그림 -->
+  <!-- 0.6초마다 오른쪽과 왼쪽으로 몸을 돌림 -->
+  <!-- 팔레트: 화이트 #F7F1E8 / 음영 #DCCFBC / 비스킷 귀 #E8D2AE / 눈코 #2B211D / 혀 #E8899A / 볼터치 #F4B9B2 -->
+
+  <g transform="translate(360, 12)">
+    <ellipse cx="84" cy="70" rx="66" ry="4" fill="#000000" opacity="0.12"/>
+    <!-- 오른쪽 보기 -->
+    <g>
+      <animate attributeName="opacity" values="1;0;1;1" keyTimes="0;0.25;0.75;1" dur="1.2s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="54" y="48" width="12" height="18" fill="#DCCFBC"/> <!-- 뒷다리 (배경) -->
+      <rect x="96" y="48" width="12" height="18" fill="#DCCFBC"/> <!-- 앞다리 (배경) -->
+      <rect x="42" y="48" width="12" height="18" fill="#F7F1E8"/> <!-- 뒷다리 (전경) -->
+      <rect x="84" y="48" width="12" height="18" fill="#F7F1E8"/> <!-- 앞다리 (전경) -->
+      <rect x="42" y="24" width="54" height="6" fill="#F7F1E8"/> <!-- 둥근 등선 -->
+      <rect x="36" y="30" width="66" height="12" fill="#F7F1E8"/> <!-- 포동포동한 몸통 -->
+      <rect x="42" y="42" width="54" height="6" fill="#DCCFBC"/> <!-- 배 아래 솜털 음영 -->
+      <rect x="102" y="36" width="6" height="12" fill="#F7F1E8"/> <!-- 앞가슴 솜털 -->
+      <rect x="30" y="6" width="18" height="6" fill="#F7F1E8"/> <!-- 몽글몽글 말린 깃털 꼬리 -->
+      <rect x="24" y="12" width="24" height="6" fill="#F7F1E8"/>
+      <rect x="30" y="18" width="12" height="6" fill="#DCCFBC"/>
+      <rect x="42" y="18" width="6" height="6" fill="#F7F1E8"/>
+      <rect x="102" y="-6" width="24" height="6" fill="#F7F1E8"/> <!-- 정수리 솜뭉치 -->
+      <rect x="96" y="0" width="36" height="6" fill="#F7F1E8"/>
+      <rect x="90" y="6" width="48" height="24" fill="#F7F1E8"/> <!-- 동그란 솜사탕 두상 -->
+      <rect x="90" y="12" width="6" height="18" fill="#DCCFBC"/> <!-- 뒤통수 음영 (몸통과 구분) -->
+      <rect x="96" y="30" width="36" height="6" fill="#DCCFBC"/> <!-- 턱 아래 솜털 음영 -->
+      <rect x="138" y="12" width="12" height="12" fill="#F7F1E8"/> <!-- 짧고 보송한 주둥이 -->
+      <rect x="138" y="24" width="6" height="6" fill="#F7F1E8"/> <!-- 수염 솜털 -->
+      <rect x="144" y="12" width="6" height="6" fill="#2B211D"/> <!-- 까만 코 -->
+      <rect x="126" y="12" width="6" height="6" fill="#2B211D"/> <!-- 동그란 눈 -->
+      <rect x="126" y="24" width="6" height="6" fill="#F4B9B2"/> <!-- 볼터치 -->
+      <rect x="138" y="24" width="6" height="6" fill="#E8899A"/> <!-- 내민 혀 -->
+      <rect x="96" y="12" width="12" height="18" fill="#E8D2AE"/> <!-- 솜털에 반쯤 묻힌 처진 귀 -->
+      <rect x="102" y="30" width="6" height="6" fill="#E8D2AE"/>
+    </g>
+    <!-- 왼쪽 보기 -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.25;0.75;1" dur="1.2s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="102" y="48" width="12" height="18" fill="#DCCFBC"/> <!-- 뒷다리 (배경) -->
+      <rect x="60" y="48" width="12" height="18" fill="#DCCFBC"/> <!-- 앞다리 (배경) -->
+      <rect x="114" y="48" width="12" height="18" fill="#F7F1E8"/> <!-- 뒷다리 (전경) -->
+      <rect x="72" y="48" width="12" height="18" fill="#F7F1E8"/> <!-- 앞다리 (전경) -->
+      <rect x="72" y="24" width="54" height="6" fill="#F7F1E8"/> <!-- 둥근 등선 -->
+      <rect x="66" y="30" width="66" height="12" fill="#F7F1E8"/> <!-- 포동포동한 몸통 -->
+      <rect x="72" y="42" width="54" height="6" fill="#DCCFBC"/> <!-- 배 아래 솜털 음영 -->
+      <rect x="60" y="36" width="6" height="12" fill="#F7F1E8"/> <!-- 앞가슴 솜털 -->
+      <rect x="120" y="6" width="18" height="6" fill="#F7F1E8"/> <!-- 몽글몽글 말린 깃털 꼬리 -->
+      <rect x="120" y="12" width="24" height="6" fill="#F7F1E8"/>
+      <rect x="126" y="18" width="12" height="6" fill="#DCCFBC"/>
+      <rect x="120" y="18" width="6" height="6" fill="#F7F1E8"/>
+      <rect x="42" y="-6" width="24" height="6" fill="#F7F1E8"/> <!-- 정수리 솜뭉치 -->
+      <rect x="36" y="0" width="36" height="6" fill="#F7F1E8"/>
+      <rect x="30" y="6" width="48" height="24" fill="#F7F1E8"/> <!-- 동그란 솜사탕 두상 -->
+      <rect x="72" y="12" width="6" height="18" fill="#DCCFBC"/> <!-- 뒤통수 음영 (몸통과 구분) -->
+      <rect x="36" y="30" width="36" height="6" fill="#DCCFBC"/> <!-- 턱 아래 솜털 음영 -->
+      <rect x="18" y="12" width="12" height="12" fill="#F7F1E8"/> <!-- 짧고 보송한 주둥이 -->
+      <rect x="24" y="24" width="6" height="6" fill="#F7F1E8"/> <!-- 수염 솜털 -->
+      <rect x="18" y="12" width="6" height="6" fill="#2B211D"/> <!-- 까만 코 -->
+      <rect x="36" y="12" width="6" height="6" fill="#2B211D"/> <!-- 동그란 눈 -->
+      <rect x="36" y="24" width="6" height="6" fill="#F4B9B2"/> <!-- 볼터치 -->
+      <rect x="24" y="24" width="6" height="6" fill="#E8899A"/> <!-- 내민 혀 -->
+      <rect x="60" y="12" width="12" height="18" fill="#E8D2AE"/> <!-- 솜털에 반쯤 묻힌 처진 귀 -->
+      <rect x="60" y="30" width="6" height="6" fill="#E8D2AE"/>
+    </g>
+  </g>
+
+</g>
+
+</g>
+<g id="part_bark">
+<g transform="translate(-378,38)">
+
+  <!-- 제자리에서 앙앙 짖으며 축하하는 비숑 / 투명 배경 / SMIL 전용 -->
+  <!-- 6px 격자 기반: 모든 rect 좌표와 크기는 6의 배수, 발바닥 y=66 기준으로 그림 -->
+  <!-- 0.4초 주기 입 벌림 + 소리 물결, 꼬리 빠르게 흔들기 -->
+  <!-- 팔레트: 화이트 #F7F1E8 / 음영 #DCCFBC / 비스킷 귀 #E8D2AE / 눈코 #2B211D / 혀 #E8899A / 볼터치 #F4B9B2 -->
+
+  <g transform="translate(360, 12)">
+    <ellipse cx="84" cy="70" rx="66" ry="4" fill="#000000" opacity="0.12"/>
+    <rect x="54" y="48" width="12" height="18" fill="#DCCFBC"/> <!-- 뒷다리 (배경) -->
+    <rect x="96" y="48" width="12" height="18" fill="#DCCFBC"/> <!-- 앞다리 (배경) -->
+    <rect x="42" y="48" width="12" height="18" fill="#F7F1E8"/> <!-- 뒷다리 (전경) -->
+    <rect x="84" y="48" width="12" height="18" fill="#F7F1E8"/> <!-- 앞다리 (전경) -->
+    <!-- 짖을 때마다 살짝 들썩 -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 -2; 0 0; 0 -2" keyTimes="0; 0.5; 1" dur="0.4s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="42" y="24" width="54" height="6" fill="#F7F1E8"/> <!-- 둥근 등선 -->
+      <rect x="36" y="30" width="66" height="12" fill="#F7F1E8"/> <!-- 포동포동한 몸통 -->
+      <rect x="42" y="42" width="54" height="6" fill="#DCCFBC"/> <!-- 배 아래 솜털 음영 -->
+      <rect x="102" y="36" width="6" height="12" fill="#F7F1E8"/> <!-- 앞가슴 솜털 -->
+      <g>
+        <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="0.2s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="30" y="6" width="18" height="6" fill="#F7F1E8"/> <!-- 몽글몽글 말린 깃털 꼬리 -->
+        <rect x="24" y="12" width="24" height="6" fill="#F7F1E8"/>
+        <rect x="30" y="18" width="12" height="6" fill="#DCCFBC"/>
+        <rect x="42" y="18" width="6" height="6" fill="#F7F1E8"/>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="0.2s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="24" y="12" width="18" height="6" fill="#F7F1E8"/> <!-- 몽글몽글 말린 깃털 꼬리 -->
+        <rect x="18" y="18" width="24" height="6" fill="#F7F1E8"/>
+        <rect x="24" y="24" width="12" height="6" fill="#DCCFBC"/>
+        <rect x="36" y="24" width="6" height="6" fill="#F7F1E8"/>
+      </g>
+      <!-- 짖는 입 -->
+      <g>
+        <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="0.4s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="102" y="-6" width="24" height="6" fill="#F7F1E8"/> <!-- 정수리 솜뭉치 -->
+        <rect x="96" y="0" width="36" height="6" fill="#F7F1E8"/>
+        <rect x="90" y="6" width="48" height="24" fill="#F7F1E8"/> <!-- 동그란 솜사탕 두상 -->
+        <rect x="90" y="12" width="6" height="18" fill="#DCCFBC"/> <!-- 뒤통수 음영 (몸통과 구분) -->
+        <rect x="96" y="30" width="36" height="6" fill="#DCCFBC"/> <!-- 턱 아래 솜털 음영 -->
+        <rect x="138" y="6" width="12" height="12" fill="#F7F1E8"/> <!-- 짧고 보송한 주둥이 -->
+        <rect x="138" y="18" width="6" height="6" fill="#F7F1E8"/> <!-- 수염 솜털 -->
+        <rect x="144" y="6" width="6" height="6" fill="#2B211D"/> <!-- 까만 코 -->
+        <rect x="126" y="6" width="6" height="6" fill="#2B211D"/> <!-- 동그란 눈 -->
+        <rect x="126" y="24" width="6" height="6" fill="#F4B9B2"/> <!-- 볼터치 -->
+        <rect x="138" y="18" width="12" height="6" fill="#7A3B44"/> <!-- 벌린 입 -->
+        <rect x="138" y="18" width="6" height="6" fill="#E8899A"/>
+        <rect x="138" y="24" width="12" height="6" fill="#F7F1E8"/> <!-- 아래턱 -->
+        <rect x="96" y="12" width="12" height="18" fill="#E8D2AE"/> <!-- 솜털에 반쯤 묻힌 처진 귀 -->
+        <rect x="102" y="30" width="6" height="6" fill="#E8D2AE"/>
+      </g>
+      <!-- 다문 입 -->
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="0.4s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="102" y="-6" width="24" height="6" fill="#F7F1E8"/> <!-- 정수리 솜뭉치 -->
+        <rect x="96" y="0" width="36" height="6" fill="#F7F1E8"/>
+        <rect x="90" y="6" width="48" height="24" fill="#F7F1E8"/> <!-- 동그란 솜사탕 두상 -->
+        <rect x="90" y="12" width="6" height="18" fill="#DCCFBC"/> <!-- 뒤통수 음영 (몸통과 구분) -->
+        <rect x="96" y="30" width="36" height="6" fill="#DCCFBC"/> <!-- 턱 아래 솜털 음영 -->
+        <rect x="138" y="6" width="12" height="12" fill="#F7F1E8"/> <!-- 짧고 보송한 주둥이 -->
+        <rect x="138" y="18" width="6" height="6" fill="#F7F1E8"/> <!-- 수염 솜털 -->
+        <rect x="144" y="6" width="6" height="6" fill="#2B211D"/> <!-- 까만 코 -->
+        <rect x="126" y="6" width="6" height="6" fill="#2B211D"/> <!-- 동그란 눈 -->
+        <rect x="126" y="24" width="6" height="6" fill="#F4B9B2"/> <!-- 볼터치 -->
+        <rect x="96" y="12" width="12" height="18" fill="#E8D2AE"/> <!-- 솜털에 반쯤 묻힌 처진 귀 -->
+        <rect x="102" y="30" width="6" height="6" fill="#E8D2AE"/>
+      </g>
+      <g>
+        <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="0.4s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="156" y="0" width="6" height="6" fill="#8C7B68"/> <!-- 소리 물결 -->
+        <rect x="162" y="6" width="6" height="12" fill="#8C7B68"/>
+        <rect x="156" y="18" width="6" height="6" fill="#8C7B68"/>
+        <rect x="168" y="-6" width="6" height="6" fill="#8C7B68"/>
+        <rect x="174" y="0" width="6" height="24" fill="#8C7B68"/>
+        <rect x="168" y="24" width="6" height="6" fill="#8C7B68"/>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="0.4s" calcMode="discrete" repeatCount="indefinite"/>
+
+      </g>
+    </g>
+  </g>
+
+</g>
+
+</g>
+<g id="part_playbow">
+<g transform="translate(-112,50)">
+
+  <!-- 엉덩이를 번쩍 들고 놀자고 조르는 비숑 (Play Bow) / 투명 배경 / SMIL 전용 -->
+  <!-- 6px 격자 기반: 모든 rect 좌표와 크기는 6의 배수, 발바닥 y=66 기준으로 그림 -->
+  <!-- 꼬리는 0.2초로 신나게, 머리는 0.6초로 통통 -->
+  <!-- 팔레트: 화이트 #F7F1E8 / 음영 #DCCFBC / 비스킷 귀 #E8D2AE / 눈코 #2B211D / 혀 #E8899A / 볼터치 #F4B9B2 -->
+
+  <g transform="translate(100, 0)">
+    <ellipse cx="87" cy="70" rx="75" ry="4" fill="#000000" opacity="0.12"/>
+    <rect x="54" y="36" width="12" height="30" fill="#DCCFBC"/> <!-- 쭉 편 뒷다리 (배경) -->
+    <rect x="42" y="12" width="24" height="6" fill="#F7F1E8"/> <!-- 번쩍 든 엉덩이 -->
+    <rect x="36" y="18" width="36" height="18" fill="#F7F1E8"/>
+    <rect x="42" y="36" width="12" height="30" fill="#F7F1E8"/> <!-- 쭉 편 뒷다리 (전경) -->
+    <rect x="60" y="30" width="30" height="12" fill="#F7F1E8"/> <!-- 아래로 기울어진 등 -->
+    <rect x="60" y="42" width="24" height="6" fill="#DCCFBC"/> <!-- 배 음영 -->
+    <rect x="78" y="36" width="30" height="18" fill="#F7F1E8"/> <!-- 낮춘 가슴 -->
+    <rect x="90" y="54" width="42" height="12" fill="#F7F1E8"/> <!-- 바닥에 쭉 뻗은 앞발 -->
+    <rect x="126" y="60" width="6" height="6" fill="#DCCFBC"/> <!-- 발끝 -->
+    <g>
+      <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="0.2s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="24" y="0" width="18" height="6" fill="#F7F1E8"/> <!-- 몽글몽글 말린 깃털 꼬리 -->
+      <rect x="18" y="6" width="24" height="6" fill="#F7F1E8"/>
+      <rect x="24" y="12" width="12" height="6" fill="#DCCFBC"/>
+      <rect x="36" y="12" width="6" height="6" fill="#F7F1E8"/>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="0.2s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="18" y="6" width="18" height="6" fill="#F7F1E8"/> <!-- 몽글몽글 말린 깃털 꼬리 -->
+      <rect x="12" y="12" width="24" height="6" fill="#F7F1E8"/>
+      <rect x="18" y="18" width="12" height="6" fill="#DCCFBC"/>
+      <rect x="30" y="18" width="6" height="6" fill="#F7F1E8"/>
+    </g>
+    <!-- 신나서 통통 튀는 머리 -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -2; 0 0" keyTimes="0; 0.5; 1" dur="0.6s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="114" y="12" width="24" height="6" fill="#F7F1E8"/> <!-- 정수리 솜뭉치 -->
+      <rect x="108" y="18" width="36" height="6" fill="#F7F1E8"/>
+      <rect x="102" y="24" width="48" height="24" fill="#F7F1E8"/> <!-- 동그란 솜사탕 두상 -->
+      <rect x="102" y="30" width="6" height="18" fill="#DCCFBC"/> <!-- 뒤통수 음영 (몸통과 구분) -->
+      <rect x="108" y="48" width="36" height="6" fill="#DCCFBC"/> <!-- 턱 아래 솜털 음영 -->
+      <rect x="150" y="30" width="12" height="12" fill="#F7F1E8"/> <!-- 짧고 보송한 주둥이 -->
+      <rect x="150" y="42" width="6" height="6" fill="#F7F1E8"/> <!-- 수염 솜털 -->
+      <rect x="156" y="30" width="6" height="6" fill="#2B211D"/> <!-- 까만 코 -->
+      <rect x="138" y="30" width="6" height="6" fill="#2B211D"/> <!-- 동그란 눈 -->
+      <rect x="138" y="42" width="6" height="6" fill="#F4B9B2"/> <!-- 볼터치 -->
+      <rect x="150" y="42" width="6" height="6" fill="#E8899A"/> <!-- 내민 혀 -->
+      <rect x="108" y="30" width="12" height="18" fill="#E8D2AE"/> <!-- 솜털에 반쯤 묻힌 처진 귀 -->
+      <rect x="114" y="48" width="6" height="6" fill="#E8D2AE"/>
+    </g>
+  </g>
+
+</g>
+
+</g>
+<g id="part_bounce">
+<g transform="translate(-118,26)">
+
+  <!-- 제자리에서 통통 뛰어오르는 비숑 / 투명 배경 / SMIL 전용 -->
+  <!-- 6px 격자 기반: 모든 rect 좌표와 크기는 6의 배수, 발바닥 y=66 기준으로 그림 -->
+  <!-- 0.8초: 웅크림 → 공중 → 착지, 공중에서는 다리 쭉 + 귀 펄럭 -->
+  <!-- 팔레트: 화이트 #F7F1E8 / 음영 #DCCFBC / 비스킷 귀 #E8D2AE / 눈코 #2B211D / 혀 #E8899A / 볼터치 #F4B9B2 -->
+
+  <g transform="translate(100, 24)">
+    <ellipse cx="84" cy="70" rx="66" ry="4" fill="#000000" opacity="0.12"><animate attributeName="opacity" values="0.12;0.06;0.04;0.06" keyTimes="0;0.3;0.5;0.7" dur="0.8s" calcMode="discrete" repeatCount="indefinite"/></ellipse>
+    <!-- 전신 점프 -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -12; 0 -18; 0 -12" keyTimes="0; 0.3; 0.5; 0.7" dur="0.8s" calcMode="discrete" repeatCount="indefinite"/>
+      <g>
+        <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.3;1" dur="0.8s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="54" y="48" width="12" height="18" fill="#DCCFBC"/> <!-- 뒷다리 (배경) -->
+        <rect x="96" y="48" width="12" height="18" fill="#DCCFBC"/> <!-- 앞다리 (배경) -->
+        <rect x="42" y="48" width="12" height="18" fill="#F7F1E8"/> <!-- 뒷다리 (전경) -->
+        <rect x="84" y="48" width="12" height="18" fill="#F7F1E8"/> <!-- 앞다리 (전경) -->
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.3;1" dur="0.8s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="48" y="48" width="12" height="6" fill="#DCCFBC"/>
+        <rect x="42" y="54" width="12" height="6" fill="#DCCFBC"/> <!-- 뒤로 뻗은 뒷다리 (배경) -->
+        <rect x="108" y="48" width="12" height="6" fill="#DCCFBC"/>
+        <rect x="114" y="54" width="12" height="6" fill="#DCCFBC"/> <!-- 앞으로 뻗은 앞다리 (배경) -->
+        <rect x="36" y="48" width="12" height="6" fill="#F7F1E8"/>
+        <rect x="30" y="54" width="12" height="6" fill="#F7F1E8"/> <!-- 뒤로 뻗은 뒷다리 (전경) -->
+        <rect x="96" y="48" width="12" height="6" fill="#F7F1E8"/>
+        <rect x="102" y="54" width="12" height="6" fill="#F7F1E8"/> <!-- 앞으로 뻗은 앞다리 (전경) -->
+      </g>
+      <rect x="42" y="24" width="54" height="6" fill="#F7F1E8"/> <!-- 둥근 등선 -->
+      <rect x="36" y="30" width="66" height="12" fill="#F7F1E8"/> <!-- 포동포동한 몸통 -->
+      <rect x="42" y="42" width="54" height="6" fill="#DCCFBC"/> <!-- 배 아래 솜털 음영 -->
+      <rect x="102" y="36" width="6" height="12" fill="#F7F1E8"/> <!-- 앞가슴 솜털 -->
+      <rect x="30" y="6" width="18" height="6" fill="#F7F1E8"/> <!-- 몽글몽글 말린 깃털 꼬리 -->
+      <rect x="24" y="12" width="24" height="6" fill="#F7F1E8"/>
+      <rect x="30" y="18" width="12" height="6" fill="#DCCFBC"/>
+      <rect x="42" y="18" width="6" height="6" fill="#F7F1E8"/>
+      <rect x="102" y="-6" width="24" height="6" fill="#F7F1E8"/> <!-- 정수리 솜뭉치 -->
+      <rect x="96" y="0" width="36" height="6" fill="#F7F1E8"/>
+      <rect x="90" y="6" width="48" height="24" fill="#F7F1E8"/> <!-- 동그란 솜사탕 두상 -->
+      <rect x="90" y="12" width="6" height="18" fill="#DCCFBC"/> <!-- 뒤통수 음영 (몸통과 구분) -->
+      <rect x="96" y="30" width="36" height="6" fill="#DCCFBC"/> <!-- 턱 아래 솜털 음영 -->
+      <rect x="138" y="12" width="12" height="12" fill="#F7F1E8"/> <!-- 짧고 보송한 주둥이 -->
+      <rect x="138" y="24" width="6" height="6" fill="#F7F1E8"/> <!-- 수염 솜털 -->
+      <rect x="144" y="12" width="6" height="6" fill="#2B211D"/> <!-- 까만 코 -->
+      <rect x="126" y="12" width="6" height="6" fill="#2B211D"/> <!-- 동그란 눈 -->
+      <rect x="126" y="24" width="6" height="6" fill="#F4B9B2"/> <!-- 볼터치 -->
+      <rect x="138" y="24" width="6" height="6" fill="#E8899A"/> <!-- 내민 혀 -->
+      <g>
+        <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.3;1" dur="0.8s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="96" y="12" width="12" height="18" fill="#E8D2AE"/> <!-- 솜털에 반쯤 묻힌 처진 귀 -->
+        <rect x="102" y="30" width="6" height="6" fill="#E8D2AE"/>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.3;1" dur="0.8s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="90" y="6" width="18" height="6" fill="#E8D2AE"/> <!-- 뒤로 펄럭이는 귀 -->
+        <rect x="84" y="12" width="12" height="6" fill="#E8D2AE"/>
       </g>
     </g>
   </g>
@@ -146,73 +871,187 @@
 </g>
 
 </g>
-<g id="part_react">
-<g transform="translate(-378,38)">
+<g id="part_lick">
+<g transform="translate(-372,26)">
 
-  <!-- 신나서 제자리에서 빙글빙글 도는 비숑 (react) / 투명 배경 / SMIL 전용 -->
+  <!-- 앉아서 앞발을 할짝할짝 핥는 비숑 / 투명 배경 / SMIL 전용 -->
   <!-- 6px 격자 기반: 모든 rect 좌표와 크기는 6의 배수, 발바닥 y=66 기준으로 그림 -->
-  <!-- 0.6초마다 오른쪽과 왼쪽으로 몸을 돌림 -->
+  <!-- 0.8초 주기 혀 낼름 + 고개 까딱 + 꼬리 살랑 -->
   <!-- 팔레트: 화이트 #F7F1E8 / 음영 #DCCFBC / 비스킷 귀 #E8D2AE / 눈코 #2B211D / 혀 #E8899A / 볼터치 #F4B9B2 -->
 
-  <g transform="translate(360, 12)">
-    <ellipse cx="84" cy="70" rx="66" ry="4" fill="#000000" opacity="0.12"/>
-    <!-- 오른쪽 보기 -->
+  <g transform="translate(360, 24)">
+    <ellipse cx="63" cy="70" rx="51" ry="4" fill="#000000" opacity="0.12"/>
     <g>
-      <animate attributeName="opacity" values="1;0;1;1" keyTimes="0;0.25;0.75;1" dur="1.2s" calcMode="discrete" repeatCount="indefinite"/>
-      <rect x="54" y="48" width="12" height="18" fill="#DCCFBC"/> <!-- 뒷다리 (배경) -->
-      <rect x="96" y="48" width="12" height="18" fill="#DCCFBC"/> <!-- 앞다리 (배경) -->
-      <rect x="42" y="48" width="12" height="18" fill="#F7F1E8"/> <!-- 뒷다리 (전경) -->
-      <rect x="84" y="48" width="12" height="18" fill="#F7F1E8"/> <!-- 앞다리 (전경) -->
-      <rect x="42" y="24" width="54" height="6" fill="#F7F1E8"/> <!-- 둥근 등선 -->
-      <rect x="36" y="30" width="66" height="12" fill="#F7F1E8"/> <!-- 포동포동한 몸통 -->
-      <rect x="42" y="42" width="54" height="6" fill="#DCCFBC"/> <!-- 배 아래 솜털 음영 -->
-      <rect x="102" y="36" width="6" height="12" fill="#F7F1E8"/> <!-- 앞가슴 솜털 -->
-      <rect x="30" y="6" width="18" height="6" fill="#F7F1E8"/> <!-- 몽글몽글 말린 깃털 꼬리 -->
-      <rect x="24" y="12" width="24" height="6" fill="#F7F1E8"/>
-      <rect x="30" y="18" width="12" height="6" fill="#DCCFBC"/>
-      <rect x="42" y="18" width="6" height="6" fill="#F7F1E8"/>
-      <rect x="102" y="-6" width="24" height="6" fill="#F7F1E8"/> <!-- 정수리 솜뭉치 -->
-      <rect x="96" y="0" width="36" height="6" fill="#F7F1E8"/>
-      <rect x="90" y="6" width="48" height="24" fill="#F7F1E8"/> <!-- 동그란 솜사탕 두상 -->
-      <rect x="90" y="12" width="6" height="18" fill="#DCCFBC"/> <!-- 뒤통수 음영 (몸통과 구분) -->
-      <rect x="96" y="30" width="36" height="6" fill="#DCCFBC"/> <!-- 턱 아래 솜털 음영 -->
-      <rect x="138" y="12" width="12" height="12" fill="#F7F1E8"/> <!-- 짧고 보송한 주둥이 -->
-      <rect x="138" y="24" width="6" height="6" fill="#F7F1E8"/> <!-- 수염 솜털 -->
-      <rect x="144" y="12" width="6" height="6" fill="#2B211D"/> <!-- 까만 코 -->
-      <rect x="126" y="12" width="6" height="6" fill="#2B211D"/> <!-- 동그란 눈 -->
-      <rect x="126" y="24" width="6" height="6" fill="#F4B9B2"/> <!-- 볼터치 -->
-      <rect x="138" y="24" width="6" height="6" fill="#E8899A"/> <!-- 내민 혀 -->
-      <rect x="96" y="12" width="12" height="18" fill="#E8D2AE"/> <!-- 솜털에 반쯤 묻힌 처진 귀 -->
-      <rect x="102" y="30" width="6" height="6" fill="#E8D2AE"/>
+      <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="0.8s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="18" y="42" width="18" height="6" fill="#F7F1E8"/> <!-- 몽글몽글 말린 깃털 꼬리 -->
+      <rect x="12" y="48" width="24" height="6" fill="#F7F1E8"/>
+      <rect x="18" y="54" width="12" height="6" fill="#DCCFBC"/>
     </g>
-    <!-- 왼쪽 보기 -->
     <g opacity="0">
-      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.25;0.75;1" dur="1.2s" calcMode="discrete" repeatCount="indefinite"/>
-      <rect x="102" y="48" width="12" height="18" fill="#DCCFBC"/> <!-- 뒷다리 (배경) -->
-      <rect x="60" y="48" width="12" height="18" fill="#DCCFBC"/> <!-- 앞다리 (배경) -->
-      <rect x="114" y="48" width="12" height="18" fill="#F7F1E8"/> <!-- 뒷다리 (전경) -->
-      <rect x="72" y="48" width="12" height="18" fill="#F7F1E8"/> <!-- 앞다리 (전경) -->
-      <rect x="72" y="24" width="54" height="6" fill="#F7F1E8"/> <!-- 둥근 등선 -->
-      <rect x="66" y="30" width="66" height="12" fill="#F7F1E8"/> <!-- 포동포동한 몸통 -->
-      <rect x="72" y="42" width="54" height="6" fill="#DCCFBC"/> <!-- 배 아래 솜털 음영 -->
-      <rect x="60" y="36" width="6" height="12" fill="#F7F1E8"/> <!-- 앞가슴 솜털 -->
-      <rect x="120" y="6" width="18" height="6" fill="#F7F1E8"/> <!-- 몽글몽글 말린 깃털 꼬리 -->
-      <rect x="120" y="12" width="24" height="6" fill="#F7F1E8"/>
-      <rect x="126" y="18" width="12" height="6" fill="#DCCFBC"/>
-      <rect x="120" y="18" width="6" height="6" fill="#F7F1E8"/>
-      <rect x="42" y="-6" width="24" height="6" fill="#F7F1E8"/> <!-- 정수리 솜뭉치 -->
-      <rect x="36" y="0" width="36" height="6" fill="#F7F1E8"/>
-      <rect x="30" y="6" width="48" height="24" fill="#F7F1E8"/> <!-- 동그란 솜사탕 두상 -->
-      <rect x="72" y="12" width="6" height="18" fill="#DCCFBC"/> <!-- 뒤통수 음영 (몸통과 구분) -->
-      <rect x="36" y="30" width="36" height="6" fill="#DCCFBC"/> <!-- 턱 아래 솜털 음영 -->
-      <rect x="18" y="12" width="12" height="12" fill="#F7F1E8"/> <!-- 짧고 보송한 주둥이 -->
-      <rect x="24" y="24" width="6" height="6" fill="#F7F1E8"/> <!-- 수염 솜털 -->
-      <rect x="18" y="12" width="6" height="6" fill="#2B211D"/> <!-- 까만 코 -->
-      <rect x="36" y="12" width="6" height="6" fill="#2B211D"/> <!-- 동그란 눈 -->
-      <rect x="36" y="24" width="6" height="6" fill="#F4B9B2"/> <!-- 볼터치 -->
-      <rect x="24" y="24" width="6" height="6" fill="#E8899A"/> <!-- 내민 혀 -->
-      <rect x="60" y="12" width="12" height="18" fill="#E8D2AE"/> <!-- 솜털에 반쯤 묻힌 처진 귀 -->
-      <rect x="60" y="30" width="6" height="6" fill="#E8D2AE"/>
+      <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="0.8s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="18" y="36" width="18" height="6" fill="#F7F1E8"/> <!-- 몽글몽글 말린 깃털 꼬리 -->
+      <rect x="12" y="42" width="24" height="6" fill="#F7F1E8"/>
+      <rect x="18" y="48" width="12" height="6" fill="#DCCFBC"/>
+    </g>
+    <rect x="36" y="30" width="30" height="6" fill="#F7F1E8"/> <!-- 앉은 엉덩이 윗선 -->
+    <rect x="30" y="36" width="42" height="24" fill="#F7F1E8"/> <!-- 동그란 엉덩이 -->
+    <rect x="30" y="60" width="42" height="6" fill="#DCCFBC"/> <!-- 바닥에 닿은 엉덩이 음영 -->
+    <rect x="66" y="60" width="18" height="6" fill="#F7F1E8"/> <!-- 접은 뒷발 -->
+    <rect x="60" y="18" width="30" height="42" fill="#F7F1E8"/> <!-- 꼿꼿이 세운 가슴 솜털 -->
+    <rect x="60" y="54" width="6" height="6" fill="#DCCFBC"/> <!-- 허벅지 경계 -->
+    <rect x="72" y="42" width="12" height="24" fill="#DCCFBC"/> <!-- 앞다리 (배경) -->
+    <!-- 머리: 발 쪽으로 숙여 까딱 -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 2; 0 0" keyTimes="0; 0.5; 1" dur="0.8s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="72" y="-12" width="24" height="6" fill="#F7F1E8"/> <!-- 정수리 솜뭉치 -->
+      <rect x="66" y="-6" width="36" height="6" fill="#F7F1E8"/>
+      <rect x="60" y="0" width="48" height="24" fill="#F7F1E8"/> <!-- 동그란 솜사탕 두상 -->
+      <rect x="60" y="6" width="6" height="18" fill="#DCCFBC"/> <!-- 뒤통수 음영 (몸통과 구분) -->
+      <rect x="66" y="24" width="36" height="6" fill="#DCCFBC"/> <!-- 턱 아래 솜털 음영 -->
+      <rect x="108" y="6" width="12" height="12" fill="#F7F1E8"/> <!-- 짧고 보송한 주둥이 -->
+      <rect x="108" y="18" width="6" height="6" fill="#F7F1E8"/> <!-- 수염 솜털 -->
+      <rect x="114" y="6" width="6" height="6" fill="#2B211D"/> <!-- 까만 코 -->
+      <rect x="96" y="6" width="6" height="6" fill="#B9A68C"/> <!-- 감은 눈 -->
+      <rect x="96" y="18" width="6" height="6" fill="#F4B9B2"/> <!-- 볼터치 -->
+      <rect x="66" y="6" width="12" height="18" fill="#E8D2AE"/> <!-- 솜털에 반쯤 묻힌 처진 귀 -->
+      <rect x="72" y="24" width="6" height="6" fill="#E8D2AE"/>
+      <g>
+        <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="0.8s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="108" y="18" width="6" height="6" fill="#E8899A"/> <!-- 낼름 -->
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="0.8s" calcMode="discrete" repeatCount="indefinite"/>
+
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -2; 0 0" keyTimes="0; 0.5; 1" dur="0.8s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="84" y="30" width="24" height="6" fill="#F7F1E8"/> <!-- 들어올린 앞발 -->
+      <rect x="108" y="24" width="12" height="12" fill="#F7F1E8"/>
+    </g>
+  </g>
+
+</g>
+
+</g>
+<g id="part_run">
+<g transform="translate(-18,44)">
+
+  <!-- 화면을 가로지르며 신나게 질주하는 비숑 / 투명 배경 / SMIL 전용 -->
+  <!-- 6px 격자 기반: 모든 rect 좌표와 크기는 6의 배수, 발바닥 y=66 기준으로 그림 -->
+  <!-- 0.36초 2프레임: 쭉 뻗기(공중) / 모으기(착지), 귀 펄럭임 동기화 -->
+  <!-- 팔레트: 화이트 #F7F1E8 / 음영 #DCCFBC / 비스킷 귀 #E8D2AE / 눈코 #2B211D / 혀 #E8899A / 볼터치 #F4B9B2 -->
+
+  <g transform="translate(0, 6)">
+    <!-- 화면을 가로지르는 이동 (합성 시 제거됨) -->
+    <g>
+      
+      <ellipse cx="84" cy="70" rx="66" ry="4" fill="#000000" opacity="0.12"><animate attributeName="opacity" values="0.04;0.12;0.04" keyTimes="0;0.5;1" dur="0.36s" calcMode="discrete" repeatCount="indefinite"/></ellipse>
+      <!-- 몸통 그룹: 보폭에 맞춰 공중으로 튀어오름 -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 -6; 0 0; 0 -6" keyTimes="0; 0.5; 1" dur="0.36s" calcMode="discrete" repeatCount="indefinite"/>
+        <!-- 쭉 뻗은 다리 (공중) -->
+        <g>
+          <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="0.36s" calcMode="discrete" repeatCount="indefinite"/>
+          <rect x="48" y="48" width="12" height="6" fill="#DCCFBC"/>
+          <rect x="42" y="54" width="12" height="6" fill="#DCCFBC"/> <!-- 뒤로 뻗은 뒷다리 (배경) -->
+          <rect x="108" y="48" width="12" height="6" fill="#DCCFBC"/>
+          <rect x="114" y="54" width="12" height="6" fill="#DCCFBC"/> <!-- 앞으로 뻗은 앞다리 (배경) -->
+          <rect x="36" y="48" width="12" height="6" fill="#F7F1E8"/>
+          <rect x="30" y="54" width="12" height="6" fill="#F7F1E8"/> <!-- 뒤로 뻗은 뒷다리 (전경) -->
+          <rect x="96" y="48" width="12" height="6" fill="#F7F1E8"/>
+          <rect x="102" y="54" width="12" height="6" fill="#F7F1E8"/> <!-- 앞으로 뻗은 앞다리 (전경) -->
+        </g>
+        <!-- 모은 다리 (착지) -->
+        <g opacity="0">
+          <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="0.36s" calcMode="discrete" repeatCount="indefinite"/>
+          <rect x="66" y="48" width="12" height="12" fill="#DCCFBC"/>
+          <rect x="90" y="48" width="12" height="12" fill="#DCCFBC"/>
+          <rect x="54" y="48" width="12" height="18" fill="#F7F1E8"/> <!-- 모은 뒷다리 -->
+          <rect x="78" y="48" width="12" height="18" fill="#F7F1E8"/> <!-- 모은 앞다리 -->
+        </g>
+        <rect x="42" y="24" width="54" height="6" fill="#F7F1E8"/> <!-- 둥근 등선 -->
+        <rect x="36" y="30" width="66" height="12" fill="#F7F1E8"/> <!-- 포동포동한 몸통 -->
+        <rect x="42" y="42" width="54" height="6" fill="#DCCFBC"/> <!-- 배 아래 솜털 음영 -->
+        <rect x="102" y="36" width="6" height="12" fill="#F7F1E8"/> <!-- 앞가슴 솜털 -->
+        <rect x="24" y="18" width="18" height="6" fill="#F7F1E8"/> <!-- 바람에 날리는 꼬리 -->
+        <rect x="18" y="24" width="24" height="6" fill="#F7F1E8"/>
+        <rect x="24" y="30" width="12" height="6" fill="#DCCFBC"/>
+        <rect x="102" y="-6" width="24" height="6" fill="#F7F1E8"/> <!-- 정수리 솜뭉치 -->
+        <rect x="96" y="0" width="36" height="6" fill="#F7F1E8"/>
+        <rect x="90" y="6" width="48" height="24" fill="#F7F1E8"/> <!-- 동그란 솜사탕 두상 -->
+        <rect x="90" y="12" width="6" height="18" fill="#DCCFBC"/> <!-- 뒤통수 음영 (몸통과 구분) -->
+        <rect x="96" y="30" width="36" height="6" fill="#DCCFBC"/> <!-- 턱 아래 솜털 음영 -->
+        <rect x="138" y="12" width="12" height="12" fill="#F7F1E8"/> <!-- 짧고 보송한 주둥이 -->
+        <rect x="138" y="24" width="6" height="6" fill="#F7F1E8"/> <!-- 수염 솜털 -->
+        <rect x="144" y="12" width="6" height="6" fill="#2B211D"/> <!-- 까만 코 -->
+        <rect x="126" y="12" width="6" height="6" fill="#2B211D"/> <!-- 동그란 눈 -->
+        <rect x="126" y="24" width="6" height="6" fill="#F4B9B2"/> <!-- 볼터치 -->
+        <rect x="138" y="24" width="6" height="6" fill="#E8899A"/> <!-- 내민 혀 -->
+        <g>
+          <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="0.36s" calcMode="discrete" repeatCount="indefinite"/>
+          <rect x="90" y="6" width="18" height="6" fill="#E8D2AE"/> <!-- 뒤로 펄럭이는 귀 -->
+          <rect x="84" y="12" width="12" height="6" fill="#E8D2AE"/>
+        </g>
+        <g opacity="0">
+          <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="0.36s" calcMode="discrete" repeatCount="indefinite"/>
+          <rect x="96" y="12" width="12" height="18" fill="#E8D2AE"/> <!-- 솜털에 반쯤 묻힌 처진 귀 -->
+          <rect x="102" y="30" width="6" height="6" fill="#E8D2AE"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+</g>
+
+</g>
+<g id="part_rest">
+<g transform="translate(-318,50)">
+
+  <!-- 스핑크스 자세로 엎드려 쉬는 비숑 / 투명 배경 / SMIL 전용 -->
+  <!-- 6px 격자 기반: 모든 rect 좌표와 크기는 6의 배수, 발바닥 y=66 기준으로 그림 -->
+  <!-- 1.2초 꼬리 살랑, 4초마다 눈 깜빡 -->
+  <!-- 팔레트: 화이트 #F7F1E8 / 음영 #DCCFBC / 비스킷 귀 #E8D2AE / 눈코 #2B211D / 혀 #E8899A / 볼터치 #F4B9B2 -->
+
+  <g transform="translate(300, 0)">
+    <ellipse cx="84" cy="70" rx="66" ry="4" fill="#000000" opacity="0.12"/>
+    <g>
+      <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="1.2s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="24" y="36" width="18" height="6" fill="#F7F1E8"/> <!-- 몽글몽글 말린 깃털 꼬리 -->
+      <rect x="18" y="42" width="24" height="6" fill="#F7F1E8"/>
+      <rect x="24" y="48" width="12" height="6" fill="#DCCFBC"/>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="1.2s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="24" y="30" width="18" height="6" fill="#F7F1E8"/> <!-- 몽글몽글 말린 깃털 꼬리 -->
+      <rect x="18" y="36" width="24" height="6" fill="#F7F1E8"/>
+      <rect x="24" y="42" width="12" height="6" fill="#DCCFBC"/>
+    </g>
+    <rect x="42" y="36" width="36" height="6" fill="#F7F1E8"/> <!-- 엎드린 엉덩이 윗선 -->
+    <rect x="36" y="42" width="72" height="18" fill="#F7F1E8"/> <!-- 바닥에 내려놓은 몸통 -->
+    <rect x="36" y="60" width="72" height="6" fill="#DCCFBC"/> <!-- 바닥 닿는 배 음영 -->
+    <rect x="108" y="54" width="36" height="12" fill="#F7F1E8"/> <!-- 앞으로 모은 앞발 -->
+    <rect x="138" y="60" width="6" height="6" fill="#DCCFBC"/> <!-- 발끝 -->
+    <rect x="108" y="12" width="24" height="6" fill="#F7F1E8"/> <!-- 정수리 솜뭉치 -->
+    <rect x="102" y="18" width="36" height="6" fill="#F7F1E8"/>
+    <rect x="96" y="24" width="48" height="24" fill="#F7F1E8"/> <!-- 동그란 솜사탕 두상 -->
+    <rect x="96" y="30" width="6" height="18" fill="#DCCFBC"/> <!-- 뒤통수 음영 (몸통과 구분) -->
+    <rect x="102" y="48" width="36" height="6" fill="#DCCFBC"/> <!-- 턱 아래 솜털 음영 -->
+    <rect x="144" y="30" width="12" height="12" fill="#F7F1E8"/> <!-- 짧고 보송한 주둥이 -->
+    <rect x="144" y="42" width="6" height="6" fill="#F7F1E8"/> <!-- 수염 솜털 -->
+    <rect x="150" y="30" width="6" height="6" fill="#2B211D"/> <!-- 까만 코 -->
+    <rect x="132" y="42" width="6" height="6" fill="#F4B9B2"/> <!-- 볼터치 -->
+    <rect x="102" y="30" width="12" height="18" fill="#E8D2AE"/> <!-- 솜털에 반쯤 묻힌 처진 귀 -->
+    <rect x="108" y="48" width="6" height="6" fill="#E8D2AE"/>
+    <!-- 뜬 눈 -->
+    <g>
+      <animate attributeName="opacity" values="1;0;1;1" keyTimes="0;0.9;0.95;1" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="132" y="30" width="6" height="6" fill="#2B211D"/>
+    </g>
+    <!-- 깜빡 -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.9;0.95;1" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="132" y="30" width="6" height="6" fill="#B9A68C"/>
     </g>
   </g>
 
@@ -221,42 +1060,130 @@
 </g>
 </defs>
 <g>
-<animate attributeName="opacity" values="1;0" keyTimes="0;0.2353" dur="34s" calcMode="discrete" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="1;0" keyTimes="0;0.0889" dur="90s" calcMode="discrete" repeatCount="indefinite"/>
+<g transform="translate(340,0)">
+
+<g transform="translate(126,0) scale(-1,1)"><use href="#part_sleep"/></g>
+</g>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.0889;0.1444" dur="90s" calcMode="discrete" repeatCount="indefinite"/>
+<g transform="translate(340,0)">
+
+<g transform="translate(117,0) scale(-1,1)"><use href="#part_doze"/></g>
+</g>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.1444;0.2" dur="90s" calcMode="discrete" repeatCount="indefinite"/>
+<g transform="translate(340,0)">
+
+<g transform="translate(138,0) scale(-1,1)"><use href="#part_stretch"/></g>
+</g>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.2;0.2444" dur="90s" calcMode="discrete" repeatCount="indefinite"/>
+<g transform="translate(340,0)">
+
+<g transform="translate(144,0) scale(-1,1)"><use href="#part_shake"/></g>
+</g>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.2444;0.3444" dur="90s" calcMode="discrete" repeatCount="indefinite"/>
 <g>
-<animateTransform attributeName="transform" type="translate" values="80 0; 160 -8; 160 -8" keyTimes="0; 0.2353; 1" dur="34s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="340 0; 340 0; 560 0; 560 0" keyTimes="0; 0.2444; 0.3444; 1" dur="90s" repeatCount="indefinite"/>
 <g><use href="#part_walk"/></g>
 </g>
 </g>
 
 <g opacity="0">
-<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.2353;0.4118" dur="34s" calcMode="discrete" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.3444;0.4333" dur="90s" calcMode="discrete" repeatCount="indefinite"/>
 <g>
-<animateTransform attributeName="transform" type="translate" values="160 -8; 160 -8; 640 -8; 640 -8" keyTimes="0; 0.2353; 0.4118; 1" dur="34s" repeatCount="indefinite"/>
-<g transform="translate(-6,0)"><use href="#part_play"/></g>
+<animateTransform attributeName="transform" type="translate" values="560 0; 560 0; 660 0; 660 0" keyTimes="0; 0.3444; 0.4333; 1" dur="90s" repeatCount="indefinite"/>
+<g transform="translate(-3,0)"><use href="#part_sniff"/></g>
 </g>
 </g>
 
 <g opacity="0">
-<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.4118;0.6471" dur="34s" calcMode="discrete" repeatCount="indefinite"/>
-<g transform="translate(640,-8)">
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.4333;0.5" dur="90s" calcMode="discrete" repeatCount="indefinite"/>
+<g transform="translate(660,0)">
+
+<g transform="translate(15,0)"><use href="#part_observe"/></g>
+</g>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;0.5444" dur="90s" calcMode="discrete" repeatCount="indefinite"/>
+<g transform="translate(660,0)">
 
 <g><use href="#part_react"/></g>
 </g>
 </g>
 
 <g opacity="0">
-<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.6471;0.8235" dur="34s" calcMode="discrete" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5444;0.5889" dur="90s" calcMode="discrete" repeatCount="indefinite"/>
+<g transform="translate(660,0)">
+
+<g><use href="#part_bark"/></g>
+</g>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5889;0.6333" dur="90s" calcMode="discrete" repeatCount="indefinite"/>
+<g transform="translate(660,0)">
+
+<g transform="translate(-9,0)"><use href="#part_playbow"/></g>
+</g>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.6333;0.6667" dur="90s" calcMode="discrete" repeatCount="indefinite"/>
+<g transform="translate(660,0)">
+
+<g><use href="#part_bounce"/></g>
+</g>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.6667;0.7444" dur="90s" calcMode="discrete" repeatCount="indefinite"/>
 <g>
-<animateTransform attributeName="transform" type="translate" values="640 -8; 640 -8; 160 -8; 160 -8" keyTimes="0; 0.6471; 0.8235; 1" dur="34s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="660 0; 660 0; 120 0; 120 0" keyTimes="0; 0.6667; 0.7444; 1" dur="90s" repeatCount="indefinite"/>
 <g transform="translate(138,0) scale(-1,1)"><use href="#part_play"/></g>
 </g>
 </g>
 
 <g opacity="0">
-<animate attributeName="opacity" values="0;1" keyTimes="0;0.8235" dur="34s" calcMode="discrete" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.7444;0.8111" dur="90s" calcMode="discrete" repeatCount="indefinite"/>
+<g transform="translate(120,0)">
+
+<g transform="translate(117,0) scale(-1,1)"><use href="#part_lick"/></g>
+</g>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.8111;0.8556" dur="90s" calcMode="discrete" repeatCount="indefinite"/>
 <g>
-<animateTransform attributeName="transform" type="translate" values="160 -8; 160 -8; 80 0" keyTimes="0; 0.8235; 1" dur="34s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="120 0; 120 0; 560 0; 560 0" keyTimes="0; 0.8111; 0.8556; 1" dur="90s" repeatCount="indefinite"/>
+<g><use href="#part_run"/></g>
+</g>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.8556;0.9222" dur="90s" calcMode="discrete" repeatCount="indefinite"/>
+<g>
+<animateTransform attributeName="transform" type="translate" values="560 0; 560 0; 340 0; 340 0" keyTimes="0; 0.8556; 0.9222; 1" dur="90s" repeatCount="indefinite"/>
 <g transform="translate(132,0) scale(-1,1)"><use href="#part_walk"/></g>
+</g>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;1" keyTimes="0;0.9222" dur="90s" calcMode="discrete" repeatCount="indefinite"/>
+<g transform="translate(340,0)">
+
+<g transform="translate(132,0) scale(-1,1)"><use href="#part_rest"/></g>
 </g>
 </g>
 </svg>

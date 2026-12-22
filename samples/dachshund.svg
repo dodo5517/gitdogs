@@ -1,5 +1,341 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 120" width="880" height="120">
 <defs>
+<g id="part_sleep">
+<g transform="translate(-340,18)">
+
+  <!-- 2. 바닥에 완전히 엎드린 닥스훈트 (초미니 다리 스플루트 자세) -->
+  <!-- 색상: 브라운 #A0672F, 진갈색 #6B4423, 탠 #D9B285, 눈/코 #2E1F14 -->
+  <g transform="translate(340, 20)">
+    
+    <!-- 바닥 그림자 -->
+    <ellipse cx="90" cy="82" rx="90" ry="4" fill="#000000" opacity="0.12"/>
+
+    <!-- 바닥에 뻗은 극단적으로 짧은 다리 (고정) -->
+    <g>
+      <!-- 뒷다리 (뒤로 뻗음, 길이 2칸=12px) -->
+      <rect x="48" y="66" width="6" height="6" fill="#6B4423"/> <!-- 먼 뒷다리 -->
+      <rect x="42" y="72" width="6" height="6" fill="#A0672F"/> <!-- 가까운 뒷다리 발목 -->
+      <rect x="36" y="72" width="6" height="6" fill="#D9B285"/> <!-- 뒷발 (탠) -->
+
+      <!-- 앞다리 (앞으로 뻗음, 길이 2칸=12px) -->
+      <rect x="132" y="66" width="6" height="6" fill="#6B4423"/> <!-- 먼 앞다리 -->
+      <rect x="138" y="72" width="6" height="6" fill="#A0672F"/> <!-- 가까운 앞다리 발목 -->
+      <rect x="144" y="72" width="6" height="6" fill="#D9B285"/> <!-- 앞발 (탠) -->
+    </g>
+
+    <!-- 숨쉬기 애니메이션 (몸통, 머리 전체가 납작하게 오르내림) -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,2; 0,0" keyTimes="0;0.5;1" dur="2.4s" repeatCount="indefinite"/>
+      
+      <!-- 바닥에 뉘여진 꼬리 -->
+      <rect x="30" y="66" width="18" height="6" fill="#A0672F"/>
+      
+      <!-- 바닥에 완전히 밀착된 긴 몸통 (길이 90px) -->
+      <rect x="48" y="54" width="90" height="18" fill="#A0672F"/> <!-- 등과 허리 -->
+      <rect x="48" y="72" width="90" height="6"  fill="#D9B285"/> <!-- 바닥에 깔린 배 (탠) -->
+
+      <!-- 바닥에 납작하게 내려놓은 머리 -->
+      <rect x="126" y="54" width="30" height="24" fill="#A0672F"/> <!-- 머리 베이스 -->
+      
+      <!-- 주둥이 (바닥 y=78에 밀착) -->
+      <rect x="156" y="66" width="12" height="6" fill="#A0672F"/> <!-- 윗 주둥이 -->
+      <rect x="156" y="72" width="18" height="6" fill="#D9B285"/> <!-- 아랫 주둥이 (탠) -->
+      <rect x="168" y="66" width="6"  height="6" fill="#2E1F14"/> <!-- 코 -->
+      
+      <!-- 바닥으로 넓게 퍼진 귀 -->
+      <rect x="126" y="60" width="12" height="18" fill="#6B4423"/>
+      
+      <!-- 평온하게 감은 눈 (가로선 6x2) -->
+      <rect x="144" y="60" width="6" height="2" fill="#2E1F14"/>
+    </g>
+
+    <!-- ========================================== -->
+    <!-- [수정됨] 완벽한 Zzz 애니메이션 (3개의 Z가 시차를 두고 떠오름) -->
+    <!-- ========================================== -->
+    <g transform="translate(144, 24)">
+      
+      <!-- 첫 번째 Z (작음, 18x18) -->
+      <g>
+        <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.2;0.6;1" dur="3s" begin="0s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -6,-24" dur="3s" begin="0s" repeatCount="indefinite"/>
+        <!-- 명확한 Z 형태 블록 -->
+        <rect x="6" y="0" width="12" height="6" fill="#6B4423"/>
+        <rect x="6" y="6" width="6" height="6" fill="#6B4423"/>
+        <rect x="0" y="12" width="12" height="6" fill="#6B4423"/>
+      </g>
+
+      <!-- 두 번째 Z (작음, 18x18) -->
+      <g transform="translate(18, -12)">
+        <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.2;0.6;1" dur="3s" begin="1s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -6,-24" dur="3s" begin="1s" repeatCount="indefinite"/>
+        <!-- 명확한 Z 형태 블록 -->
+        <rect x="6" y="0" width="12" height="6" fill="#6B4423"/>
+        <rect x="6" y="6" width="6" height="6" fill="#6B4423"/>
+        <rect x="0" y="12" width="12" height="6" fill="#6B4423"/>
+      </g>
+
+      <!-- 세 번째 Z (큼, 24x24) -->
+      <g transform="translate(36, -24)">
+        <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.2;0.6;1" dur="3s" begin="2s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -6,-24" dur="3s" begin="2s" repeatCount="indefinite"/>
+        <!-- 더 큰 Z 형태 블록 -->
+        <rect x="6" y="0" width="18" height="6" fill="#6B4423"/>
+        <rect x="12" y="6" width="6" height="6" fill="#6B4423"/>
+        <rect x="6" y="12" width="6" height="6" fill="#6B4423"/>
+        <rect x="0" y="18" width="18" height="6" fill="#6B4423"/>
+      </g>
+      
+    </g>
+
+  </g>
+
+</g>
+
+</g>
+<g id="part_doze">
+<g transform="translate(-88,4)">
+
+  <!-- 3. 앉아서 졸기 (식빵 자세에서 고개 떨구기) -->
+  <g transform="translate(100, 46)">
+    
+    <!-- 바닥에 넓게 퍼진 엎드린 그림자 -->
+    <ellipse cx="84" cy="70" rx="90" ry="4" fill="#000000" opacity="0.12"/>
+
+    <!-- 바닥에 밀착한 뒷다리 (뒤로 뻗음) -->
+    <rect x="-6" y="60" width="18" height="6" fill="#A0672F"/>
+    <rect x="-12" y="60" width="6" height="6" fill="#D9B285"/>
+    
+    <!-- 바닥에 밀착한 앞다리 (앞으로 뻗음) -->
+    <rect x="132" y="60" width="12" height="6" fill="#A0672F"/>
+    <rect x="144" y="60" width="6" height="6" fill="#D9B285"/>
+
+    <!-- 바닥에 내려놓은 꼬리 -->
+    <rect x="-6" y="42" width="18" height="6" fill="#A0672F"/>
+
+    <!-- 베이스 몸통 100% 유지 (y축만 바닥으로 내림) -->
+    <rect x="12" y="42" width="120" height="24" fill="#A0672F"/>
+    <rect x="24" y="60" width="96" height="6" fill="#D9B285"/>
+
+    <!-- 고개를 숙일 때 목이 분리되어 보이지 않도록 채워주는 안쪽 블록 -->
+    <rect x="120" y="36" width="24" height="18" fill="#A0672F"/>
+
+    <!-- ========================================== -->
+    <!-- 머리 그룹 (천천히 숙이다 화들짝 깨기) -->
+    <!-- ========================================== -->
+    <g>
+      <!-- 5초 주기: 천천히 바닥으로 떨어지다(0.85) 번쩍 들기(0.9) -->
+      <animateTransform attributeName="transform" type="translate" 
+        values="0,0; 0,6; 0,12; 0,12; 0,0; 0,0" 
+        keyTimes="0; 0.3; 0.6; 0.85; 0.9; 1" 
+        dur="5s" calcMode="discrete" repeatCount="indefinite"/>
+      
+      <!-- 머리 베이스 (엎드린 높이에 맞춤) -->
+      <rect x="120" y="24" width="30" height="24" fill="#A0672F"/>
+      <rect x="120" y="30" width="12" height="18" fill="#6B4423"/>
+      <rect x="150" y="30" width="12" height="6" fill="#A0672F"/>
+      <rect x="150" y="36" width="18" height="6" fill="#D9B285"/>
+      <rect x="162" y="30" width="6" height="6" fill="#2E1F14"/> <!-- 코 -->
+      
+      <!-- 눈 애니메이션 (졸릴 때 감기) -->
+      <g>
+        <animate attributeName="opacity" values="1;0;0;1;1" keyTimes="0; 0.1; 0.85; 0.9; 1" dur="5s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="138" y="30" width="6" height="6" fill="#2E1F14"/> <!-- 뜬 눈 -->
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0; 0.1; 0.85; 0.9; 1" dur="5s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="138" y="34" width="6" height="2" fill="#2E1F14"/> <!-- 감은 눈 -->
+      </g>
+    </g>
+
+  </g>
+
+</g>
+
+</g>
+<g id="part_stretch">
+<g transform="translate(-100,4)">
+
+  <!-- 1. 기지개 (다운독 자세 & 하품) -->
+  <!-- 색상: 브라운 #A0672F, 진갈색 #6B4423, 탠 #D9B285, 눈/코 #2E1F14, 혀 #ED94A4 -->
+  <g transform="translate(100, 46)">
+    
+    <!-- 바닥 그림자 (스트레칭 시 앞뒤로 길어짐) -->
+    <ellipse cx="84" cy="70" rx="82" ry="4" fill="#000000" opacity="0.12">
+      <animate attributeName="rx" values="82; 100; 100; 82" keyTimes="0; 0.2; 0.8; 1" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="84; 96; 96; 84" keyTimes="0; 0.2; 0.8; 1" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- 고정된 뒷다리 -->
+    <rect x="18" y="54" width="12" height="6" fill="#A0672F"/>
+    <rect x="18" y="60" width="12" height="6" fill="#D9B285"/>
+    <rect x="36" y="54" width="12" height="6" fill="#6B4423"/>
+    
+    <!-- 꼬리 흔들기 -->
+    <rect x="12" y="24" width="6" height="6" fill="#A0672F"/>
+    <g>
+      <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="0.8s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="0" y="12" width="12" height="6" fill="#A0672F"/>
+      <rect x="6" y="18" width="12" height="6" fill="#A0672F"/>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="0.8s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="6" y="6" width="12" height="6" fill="#A0672F"/>
+      <rect x="12" y="12" width="6" height="12" fill="#A0672F"/>
+    </g>
+
+    <!-- ========================================== -->
+    <!-- 프레임 A: 서 있는 기본 자세 (0~1초, 3.5~4초) -->
+    <!-- ========================================== -->
+    <g>
+      <animate attributeName="opacity" values="1;0;0;1" keyTimes="0; 0.25; 0.875; 1" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+      <!-- 기본 몸통 -->
+      <rect x="12" y="30" width="120" height="24" fill="#A0672F"/>
+      <rect x="24" y="48" width="96" height="6" fill="#D9B285"/>
+      <!-- 앞다리 -->
+      <rect x="102" y="54" width="12" height="6" fill="#6B4423"/>
+      <rect x="120" y="54" width="12" height="6" fill="#A0672F"/>
+      <rect x="120" y="60" width="12" height="6" fill="#D9B285"/>
+      <!-- 머리 -->
+      <rect x="120" y="12" width="30" height="24" fill="#A0672F"/>
+      <rect x="120" y="18" width="12" height="18" fill="#6B4423"/>
+      <rect x="150" y="18" width="12" height="6" fill="#A0672F"/>
+      <rect x="150" y="24" width="18" height="6" fill="#D9B285"/>
+      <rect x="162" y="18" width="6" height="6" fill="#2E1F14"/>
+      <rect x="138" y="18" width="6" height="6" fill="#2E1F14"/>
+    </g>
+
+    <!-- ========================================== -->
+    <!-- 프레임 B: 쭉 뻗은 기지개 자세 (1초~3.5초) -->
+    <!-- 6px 블록 단위로 몸통을 계단식으로 낮춰 활처럼 휜 형태를 완벽 구현 -->
+    <!-- ========================================== -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0; 0.25; 0.875; 1" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+      
+      <!-- 휘어진 몸통 (3단계 계단식 하강) -->
+      <!-- 엉덩이 (가장 높음) -->
+      <rect x="12" y="30" width="30" height="24" fill="#A0672F"/>
+      <rect x="24" y="48" width="18" height="6" fill="#D9B285"/>
+      <!-- 허리 (중간) -->
+      <rect x="42" y="36" width="36" height="24" fill="#A0672F"/>
+      <rect x="42" y="54" width="36" height="6" fill="#D9B285"/>
+      <!-- 가슴 (가장 낮음) -->
+      <rect x="78" y="42" width="36" height="24" fill="#A0672F"/>
+      <rect x="78" y="60" width="36" height="6" fill="#D9B285"/>
+      
+      <!-- 땅에 밀착해 앞으로 뻗은 앞다리 -->
+      <rect x="114" y="54" width="30" height="6" fill="#A0672F"/>
+      <rect x="144" y="54" width="12" height="6" fill="#D9B285"/>
+      <rect x="114" y="48" width="18" height="6" fill="#6B4423"/>
+
+      <!-- 바닥으로 낮아진 머리 -->
+      <rect x="114" y="36" width="30" height="24" fill="#A0672F"/>
+      <rect x="114" y="42" width="12" height="18" fill="#6B4423"/>
+      <rect x="144" y="42" width="12" height="6" fill="#A0672F"/>
+      <rect x="156" y="42" width="6" height="6" fill="#2E1F14"/> <!-- 코 -->
+
+      <!-- 하품 애니메이션 (입 벌림 + 눈 감음) -->
+      <g>
+        <!-- 평소 입과 눈 -->
+        <animate attributeName="opacity" values="1;0;1" keyTimes="0; 0.4; 0.7" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="144" y="48" width="18" height="6" fill="#D9B285"/> <!-- 닫힌 주둥이 -->
+        <rect x="132" y="42" width="6" height="6" fill="#2E1F14"/> <!-- 뜬 눈 -->
+      </g>
+      <g opacity="0">
+        <!-- 하품하는 입과 감은 눈 -->
+        <animate attributeName="opacity" values="0;1;0" keyTimes="0; 0.4; 0.7" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="144" y="54" width="18" height="6" fill="#D9B285"/> <!-- 아래로 벌어진 주둥이 -->
+        <rect x="144" y="48" width="12" height="6" fill="#2E1F14"/> <!-- 입 안 (검정) -->
+        <rect x="156" y="48" width="6" height="6" fill="#ED94A4"/>  <!-- 혀 (분홍) -->
+        <rect x="132" y="44" width="6" height="2" fill="#2E1F14"/> <!-- 꽉 감은 눈 -->
+      </g>
+    </g>
+
+  </g>
+
+</g>
+
+</g>
+<g id="part_shake">
+<g transform="translate(-100,4)">
+
+  <!-- 4. 부르르 털기 (머리 -> 몸통 순차적 진동) -->
+  <!-- 색상: 브라운 #A0672F, 진갈색 #6B4423, 탠 #D9B285, 눈/코 #2E1F14 -->
+  <g transform="translate(100, 46)">
+    
+    <ellipse cx="84" cy="70" rx="82" ry="4" fill="#000000" opacity="0.12"/>
+
+    <!-- 털 때 다리는 바닥에 고정됨 -->
+    <rect x="18" y="54" width="12" height="6" fill="#A0672F"/><rect x="18" y="60" width="12" height="6" fill="#D9B285"/>
+    <rect x="36" y="54" width="12" height="6" fill="#6B4423"/><rect x="102" y="54" width="12" height="6" fill="#6B4423"/>
+    <rect x="120" y="54" width="12" height="6" fill="#A0672F"/><rect x="120" y="60" width="12" height="6" fill="#D9B285"/>
+
+    <!-- ========================================== -->
+    <!-- 2단계: 몸통 부르르 털기 (머리 털기가 끝날 즈음 시작) -->
+    <!-- ========================================== -->
+    <g>
+      <!-- 4초 주기 중 1.4초~2.2초 구간에 상하좌우 진동 -->
+      <animateTransform attributeName="transform" type="translate" 
+        values="0,0; -6,6; 6,-6; -6,6; 6,-6; 0,0; 0,0" 
+        keyTimes="0; 0.35; 0.40; 0.45; 0.50; 0.55; 1" 
+        dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+
+      <rect x="12" y="30" width="120" height="24" fill="#A0672F"/>
+      <rect x="24" y="48" width="96" height="6" fill="#D9B285"/>
+      <rect x="12" y="24" width="6" height="6" fill="#A0672F"/> <!-- 꼬리 베이스 -->
+      
+      <!-- 몸 털 때 꼬리 잔상 -->
+      <g>
+        <animate attributeName="opacity" values="1;0;1" keyTimes="0; 0.35; 0.55" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="0" y="12" width="6" height="6" fill="#A0672F"/>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;1;0" keyTimes="0; 0.35; 0.55" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="0" y="6" width="6" height="6" fill="#A0672F"/>
+      </g>
+    </g>
+
+    <!-- ========================================== -->
+    <!-- 1단계: 머리 부르르 털기 (가장 먼저 시작) -->
+    <!-- ========================================== -->
+    <g>
+      <!-- 4초 주기 중 1.0초~1.8초 구간에 좌우로 격하게 진동 -->
+      <animateTransform attributeName="transform" type="translate" 
+        values="0,0; -6,0; 6,0; -6,0; 6,0; -6,0; 6,0; 0,0; 0,0" 
+        keyTimes="0; 0.25; 0.30; 0.35; 0.40; 0.45; 0.45; 0.50; 1" 
+        dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+        
+      <rect x="120" y="12" width="30" height="24" fill="#A0672F"/>
+      <rect x="150" y="18" width="12" height="6" fill="#A0672F"/>
+      <rect x="150" y="24" width="18" height="6" fill="#D9B285"/>
+      <rect x="162" y="18" width="6" height="6" fill="#2E1F14"/>
+      <rect x="138" y="20" width="6" height="2" fill="#2E1F14"/> <!-- 털 때 눈 질끈 감음 -->
+
+      <!-- 털 때 양옆으로 날아가는 펄럭이는 귀 애니메이션 -->
+      <g>
+        <animate attributeName="opacity" values="1;0;1" keyTimes="0; 0.25; 0.50" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="120" y="18" width="12" height="18" fill="#6B4423"/> <!-- 평소 차분한 귀 -->
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;1;0" keyTimes="0; 0.25; 0.50" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+        <!-- 좌우로 수평으로 날아가는 귀 조각들 -->
+        <rect x="108" y="12" width="12" height="6" fill="#6B4423"/> <!-- 뒤쪽 펄럭임 -->
+        <rect x="150" y="12" width="12" height="6" fill="#6B4423"/> <!-- 앞쪽 펄럭임 -->
+      </g>
+    </g>
+
+    <!-- 털 때 튀는 물방울/먼지 이펙트 -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0; 1; 0" keyTimes="0; 0.3; 0.55" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="100" y="0" width="6" height="6" fill="#D9B285"/>
+      <rect x="160" y="-12" width="6" height="6" fill="#A0672F"/>
+      <rect x="180" y="18" width="6" height="6" fill="#6B4423"/>
+    </g>
+
+  </g>
+
+</g>
+
+</g>
 <g id="part_walk">
 <g transform="translate(0,50)">
 
@@ -76,6 +412,741 @@
       <rect x="102" y="60" width="12" height="6" fill="#D9B285"/>
       <rect x="120" y="54" width="12" height="6" fill="#6B4423"/>
     </g>
+  </g>
+
+</g>
+
+</g>
+<g id="part_sniff">
+<g transform="translate(0,50)">
+
+  <!-- 1. 냄새 맡으며 탐색 (머리-주둥이 하단 일치 + 킁킁 마크 이동) -->
+  <!-- 색상: 브라운 #A0672F, 진갈색 #6B4423, 탠 #D9B285, 눈/코 #2E1F14 -->
+  
+  <g>
+    <!-- 마스터 이동: 35초 동안 7번의 [걷기-멈춤]을 반복하며 횡단 -->
+    
+
+    <!-- 바닥 그림자 -->
+    <ellipse cx="84" cy="70" rx="82" ry="4" fill="#000000" opacity="0.12"/>
+
+    <!-- ========================================== -->
+    <!-- [1] 다리 그룹 -->
+    <!-- ========================================== -->
+    <g>
+      <animate attributeName="opacity" 
+        values="1; 0; 1; 0; 1; 0; 1; 0; 1; 0; 1; 1" 
+        keyTimes="0; 0.06; 0.12; 0.18; 0.24; 0.30; 0.36; 0.42; 0.48; 0.54; 0.6; 1" 
+        dur="5s" calcMode="discrete" repeatCount="indefinite"/>
+      <!-- 발끝 높이는 y=60 + height 6 = 66 -->
+      <rect x="18" y="54" width="12" height="6" fill="#A0672F"/><rect x="18" y="60" width="12" height="6" fill="#D9B285"/>
+      <rect x="36" y="54" width="12" height="6" fill="#6B4423"/><rect x="102" y="54" width="12" height="6" fill="#6B4423"/>
+      <rect x="120" y="54" width="12" height="6" fill="#A0672F"/><rect x="120" y="60" width="12" height="6" fill="#D9B285"/>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" 
+        values="0; 1; 0; 1; 0; 1; 0; 1; 0; 1; 0; 0" 
+        keyTimes="0; 0.06; 0.12; 0.18; 0.24; 0.30; 0.36; 0.42; 0.48; 0.54; 0.6; 1" 
+        dur="5s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="18" y="54" width="12" height="6" fill="#6B4423"/>
+      <rect x="36" y="54" width="12" height="6" fill="#A0672F"/><rect x="36" y="60" width="12" height="6" fill="#D9B285"/>
+      <rect x="102" y="54" width="12" height="6" fill="#A0672F"/><rect x="102" y="60" width="12" height="6" fill="#D9B285"/>
+      <rect x="120" y="54" width="12" height="6" fill="#6B4423"/>
+    </g>
+
+    <!-- ========================================== -->
+    <!-- [2] 상체 및 꼬리 그룹 -->
+    <!-- ========================================== -->
+    <g>
+      <!-- 몸통 걷기 반동 -->
+      <animateTransform attributeName="transform" type="translate" 
+        values="0,0; 0,2; 0,0; 0,2; 0,0; 0,2; 0,0; 0,2; 0,0; 0,2; 0,0; 0,0" 
+        keyTimes="0; 0.06; 0.12; 0.18; 0.24; 0.30; 0.36; 0.42; 0.48; 0.54; 0.6; 1" 
+        dur="5s" calcMode="discrete" repeatCount="indefinite"/>
+
+      <!-- 꼬리 -->
+      <g>
+        <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="0.2s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="0" y="12" width="12" height="6" fill="#A0672F"/>
+        <rect x="6" y="18" width="12" height="6" fill="#A0672F"/>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="0.2s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="6" y="6" width="12" height="6" fill="#A0672F"/>
+        <rect x="12" y="12" width="6" height="12" fill="#A0672F"/>
+      </g>
+      <rect x="12" y="24" width="6" height="6" fill="#A0672F"/>
+
+      <!-- 긴 몸통 -->
+      <rect x="12" y="30" width="126" height="24" fill="#A0672F"/>
+      <rect x="24" y="48" width="108" height="6" fill="#D9B285"/>
+
+      <!-- ========================================== -->
+      <!-- [3] 머리 그룹 (머리 밑선 발끝에 정렬 + 주둥이 내림) -->
+      <!-- ========================================== -->
+      <g>
+        <!-- 멈춰서서 씰룩거리는 애니메이션 -->
+        <animateTransform attributeName="transform" type="translate" 
+          values="0,0; 0,0; 2,0; 0,0; 2,0; 0,0; 2,0; 0,0; 2,0; 0,0" 
+          keyTimes="0; 0.6; 0.65; 0.7; 0.75; 0.8; 0.85; 0.9; 0.95; 1" 
+          dur="5s" calcMode="discrete" repeatCount="indefinite" additive="sum"/>
+        
+        <!-- 머리 베이스와 귀: 하단 y=66 (발끝 정렬) -->
+        <rect x="132" y="42" width="30" height="24" fill="#A0672F"/>
+        <rect x="132" y="48" width="12" height="18" fill="#6B4423"/>
+        <rect x="150" y="48" width="6" height="6" fill="#2E1F14"/> <!-- 눈 -->
+
+        <!-- ========================================== -->
+        <!-- [수정됨] 주둥이 블록 (윗 주둥이, 아랫 주둥이, 코) -->
+        <!-- 머리 하단 y=66에 맞추기 위해 주둥이 조각 전체를 y축으로 6px 내림 -->
+        <!-- 아랫 주둥이 하단 y=60+6=66 -->
+        <!-- ========================================== -->
+        <rect x="162" y="54" width="12" height="6" fill="#A0672F"/>  <!-- 윗 주둥이 (이전 y=48) -->
+        <rect x="162" y="60" width="18" height="6" fill="#D9B285"/>  <!-- 아랫 주둥이 (이전 y=54) -->
+        <rect x="174" y="54" width="6" height="6" fill="#2E1F14"/>   <!-- 코 (이전 y=48) -->
+
+        <!-- ========================================== -->
+        <!-- [수정됨] 킁킁 액션 마크 -->
+        <!-- 주둥이가 내려간 만큼 마크 그룹 전체를 y축으로 6px 내림 -->
+        <!-- ========================================== -->
+        <g opacity="0">
+          <animate attributeName="opacity" values="0; 0; 1; 0; 1; 0; 1; 0; 1; 0" keyTimes="0; 0.6; 0.65; 0.7; 0.75; 0.8; 0.85; 0.9; 0.95; 1" dur="5s" calcMode="discrete" repeatCount="indefinite"/>
+          <rect x="186" y="48" width="6" height="6" fill="#6B4423"/> <!-- 이전 y=42 -->
+          <rect x="186" y="60" width="6" height="6" fill="#6B4423"/> <!-- 이전 y=54 -->
+        </g>
+        <g opacity="0">
+          <animate attributeName="opacity" values="0; 0; 0; 1; 0; 1; 0; 1; 0; 0" keyTimes="0; 0.6; 0.65; 0.7; 0.75; 0.8; 0.85; 0.9; 0.95; 1" dur="5s" calcMode="discrete" repeatCount="indefinite"/>
+          <rect x="192" y="54" width="6" height="6" fill="#6B4423"/> <!-- 이전 y=48 -->
+        </g>
+      </g>
+    </g>
+  </g>
+
+</g>
+
+</g>
+<g id="part_dig">
+<g transform="translate(-360,4)">
+
+  <!-- 3. 제자리에서 땅 파기 (기존 베이스 100% 유지 + 90도 꺾인 머리 + 위로 튀는 흙) -->
+  <!-- 중앙 고정 배치 (translate 360, 46) -->
+  <g transform="translate(360, 46)">
+    
+    <!-- 고정된 바닥 그림자 -->
+    <ellipse cx="84" cy="70" rx="82" ry="4" fill="#000000" opacity="0.12"/>
+
+    <!-- ========================================== -->
+    <!-- 뒤로 튀어 오르는 흙먼지 파티클 (위로 솟구쳤다가 뒤로 떨어지는 포물선 궤적) -->
+    <!-- 머리(우측) 방향으로는 절대 넘어가지 않음 -->
+    <!-- ========================================== -->
+    <!-- 파티클 1 (진갈색) -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="114 60; 72 30; 12 66" keyTimes="0;0.5;1" dur="0.25s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0" keyTimes="0;0.6;1" dur="0.25s" repeatCount="indefinite"/>
+      <rect x="0" y="0" width="6" height="6" fill="#6B4423"/>
+    </g>
+    <!-- 파티클 2 (탠) -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="108 54; 60 24; 0 66" keyTimes="0;0.5;1" dur="0.3s" begin="0.1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0" keyTimes="0;0.6;1" dur="0.3s" begin="0.1s" repeatCount="indefinite"/>
+      <rect x="0" y="0" width="6" height="6" fill="#D9B285"/>
+    </g>
+    <!-- 파티클 3 (탠) -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="120 60; 84 36; 36 66" keyTimes="0;0.5;1" dur="0.2s" begin="0.05s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0" keyTimes="0;0.6;1" dur="0.2s" begin="0.05s" repeatCount="indefinite"/>
+      <rect x="0" y="0" width="6" height="6" fill="#D9B285"/>
+    </g>
+    <!-- 파티클 4 (진갈색) -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="114 66; 90 42; 48 66" keyTimes="0;0.5;1" dur="0.2s" begin="0.15s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0" keyTimes="0;0.6;1" dur="0.2s" begin="0.15s" repeatCount="indefinite"/>
+      <rect x="0" y="0" width="6" height="6" fill="#6B4423"/>
+    </g>
+
+    <!-- ========================================== -->
+    <!-- 땅 파는 반동 (매우 빠르고 짧은 들썩임: 0.15s 주기) -->
+    <!-- ========================================== -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 2; 0 0" keyTimes="0;0.5;1" dur="0.15s" calcMode="discrete" repeatCount="indefinite"/>
+
+      <!-- 미친듯이 빠르게 흔들리는 꼬리 -->
+      <g>
+        <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="0.15s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="0" y="12" width="12" height="6" fill="#A0672F"/>
+        <rect x="6" y="18" width="12" height="6" fill="#A0672F"/>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="0.15s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="6" y="6" width="12" height="6" fill="#A0672F"/>
+        <rect x="12" y="12" width="6" height="12" fill="#A0672F"/>
+      </g>
+      <rect x="12" y="24" width="6" height="6" fill="#A0672F"/> <!-- 꼬리 베이스 -->
+
+      <!-- 긴 몸통 (기존 걷기 베이스 완전 동일: 120x24) -->
+      <rect x="12" y="30" width="120" height="24" fill="#A0672F"/>
+      <rect x="24" y="48" width="96" height="6" fill="#D9B285"/>
+
+      <!-- ========================================== -->
+      <!-- [수정됨] 직각(90도)으로 바닥을 향해 꺾은 머리 -->
+      <!-- 기존 얼굴 블록의 가로/세로 길이를 그대로 뒤집어 형태 유지 -->
+      <!-- ========================================== -->
+      <!-- 머리 베이스 (기존 30x24 -> 회전하여 24x30) -->
+      <rect x="114" y="24" width="24" height="30" fill="#A0672F"/>
+      
+      <!-- 중력에 의해 앞으로 툭 떨어진 귀 (기존 12x18) -->
+      <rect x="114" y="36" width="12" height="18" fill="#6B4423"/>
+      
+      <!-- 바닥을 파고 있는 주둥이 (가로형 주둥이를 세로로 세움) -->
+      <rect x="132" y="54" width="6" height="12" fill="#A0672F"/>  <!-- 윗 주둥이(우측) -->
+      <rect x="126" y="54" width="6" height="18" fill="#D9B285"/>  <!-- 아랫 주둥이(좌측, 탠) -->
+      
+      <!-- 제일 바닥에 닿은 코 -->
+      <rect x="132" y="66" width="6" height="6" fill="#2E1F14"/>
+      
+      <!-- 구덩이를 집중해서 쳐다보는 눈 -->
+      <rect x="132" y="42" width="6" height="6" fill="#2E1F14"/>
+    </g>
+
+    <!-- ========================================== -->
+    <!-- 고정되어 버티는 뒷다리 -->
+    <!-- ========================================== -->
+    <rect x="18" y="54" width="12" height="6" fill="#A0672F"/>
+    <rect x="18" y="60" width="12" height="6" fill="#D9B285"/>
+    <rect x="36" y="54" width="12" height="6" fill="#6B4423"/>
+
+    <!-- ========================================== -->
+    <!-- 모터처럼 빠르게 흙을 파내는 앞다리 교차 (0.15초 주기) -->
+    <!-- ========================================== -->
+    <g>
+      <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="0.15s" calcMode="discrete" repeatCount="indefinite"/>
+      <!-- 앞으로 내뻗어 흙을 긁는 가까운 앞다리 -->
+      <rect x="120" y="54" width="12" height="6" fill="#A0672F"/>
+      <rect x="120" y="60" width="12" height="6" fill="#D9B285"/>
+      <!-- 뒤로 흙을 차내는 먼 쪽 앞다리 (그림자) -->
+      <rect x="96" y="54" width="18" height="6" fill="#6B4423"/>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="0.15s" calcMode="discrete" repeatCount="indefinite"/>
+      <!-- 뒤로 흙을 차내는 가까운 앞다리 -->
+      <rect x="102" y="54" width="18" height="6" fill="#A0672F"/>
+      <!-- 앞으로 내뻗어 흙을 긁는 먼 쪽 앞다리 (그림자) -->
+      <rect x="114" y="54" width="12" height="6" fill="#6B4423"/>
+      <rect x="114" y="60" width="12" height="6" fill="#6B4423"/> 
+    </g>
+
+  </g>
+
+</g>
+
+</g>
+<g id="part_observe">
+<g transform="translate(0,50)">
+
+  <!-- 1. 냄새 맡으며 탐색 (머리-주둥이 하단 일치 + 킁킁 마크 이동) -->
+  <!-- 색상: 브라운 #A0672F, 진갈색 #6B4423, 탠 #D9B285, 눈/코 #2E1F14 -->
+  
+  <g>
+    <!-- 마스터 이동: 35초 동안 7번의 [걷기-멈춤]을 반복하며 횡단 -->
+    
+
+    <!-- 바닥 그림자 -->
+    <ellipse cx="84" cy="70" rx="82" ry="4" fill="#000000" opacity="0.12"/>
+
+    <!-- ========================================== -->
+    <!-- [1] 다리 그룹 -->
+    <!-- ========================================== -->
+    <g>
+      <animate attributeName="opacity" 
+        values="1; 0; 1; 0; 1; 0; 1; 0; 1; 0; 1; 1" 
+        keyTimes="0; 0.06; 0.12; 0.18; 0.24; 0.30; 0.36; 0.42; 0.48; 0.54; 0.6; 1" 
+        dur="5s" calcMode="discrete" repeatCount="indefinite"/>
+      <!-- 발끝 높이는 y=60 + height 6 = 66 -->
+      <rect x="18" y="54" width="12" height="6" fill="#A0672F"/><rect x="18" y="60" width="12" height="6" fill="#D9B285"/>
+      <rect x="36" y="54" width="12" height="6" fill="#6B4423"/><rect x="102" y="54" width="12" height="6" fill="#6B4423"/>
+      <rect x="120" y="54" width="12" height="6" fill="#A0672F"/><rect x="120" y="60" width="12" height="6" fill="#D9B285"/>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" 
+        values="0; 1; 0; 1; 0; 1; 0; 1; 0; 1; 0; 0" 
+        keyTimes="0; 0.06; 0.12; 0.18; 0.24; 0.30; 0.36; 0.42; 0.48; 0.54; 0.6; 1" 
+        dur="5s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="18" y="54" width="12" height="6" fill="#6B4423"/>
+      <rect x="36" y="54" width="12" height="6" fill="#A0672F"/><rect x="36" y="60" width="12" height="6" fill="#D9B285"/>
+      <rect x="102" y="54" width="12" height="6" fill="#A0672F"/><rect x="102" y="60" width="12" height="6" fill="#D9B285"/>
+      <rect x="120" y="54" width="12" height="6" fill="#6B4423"/>
+    </g>
+
+    <!-- ========================================== -->
+    <!-- [2] 상체 및 꼬리 그룹 -->
+    <!-- ========================================== -->
+    <g>
+      <!-- 몸통 걷기 반동 -->
+      <animateTransform attributeName="transform" type="translate" 
+        values="0,0; 0,2; 0,0; 0,2; 0,0; 0,2; 0,0; 0,2; 0,0; 0,2; 0,0; 0,0" 
+        keyTimes="0; 0.06; 0.12; 0.18; 0.24; 0.30; 0.36; 0.42; 0.48; 0.54; 0.6; 1" 
+        dur="5s" calcMode="discrete" repeatCount="indefinite"/>
+
+      <!-- 꼬리 -->
+      <g>
+        <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="0.2s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="0" y="12" width="12" height="6" fill="#A0672F"/>
+        <rect x="6" y="18" width="12" height="6" fill="#A0672F"/>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="0.2s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="6" y="6" width="12" height="6" fill="#A0672F"/>
+        <rect x="12" y="12" width="6" height="12" fill="#A0672F"/>
+      </g>
+      <rect x="12" y="24" width="6" height="6" fill="#A0672F"/>
+
+      <!-- 긴 몸통 -->
+      <rect x="12" y="30" width="126" height="24" fill="#A0672F"/>
+      <rect x="24" y="48" width="108" height="6" fill="#D9B285"/>
+
+      <!-- ========================================== -->
+      <!-- [3] 머리 그룹 (머리 밑선 발끝에 정렬 + 주둥이 내림) -->
+      <!-- ========================================== -->
+      <g>
+        <!-- 멈춰서서 씰룩거리는 애니메이션 -->
+        <animateTransform attributeName="transform" type="translate" 
+          values="0,0; 0,0; 2,0; 0,0; 2,0; 0,0; 2,0; 0,0; 2,0; 0,0" 
+          keyTimes="0; 0.6; 0.65; 0.7; 0.75; 0.8; 0.85; 0.9; 0.95; 1" 
+          dur="5s" calcMode="discrete" repeatCount="indefinite" additive="sum"/>
+        
+        <!-- 머리 베이스와 귀: 하단 y=66 (발끝 정렬) -->
+        <rect x="132" y="42" width="30" height="24" fill="#A0672F"/>
+        <rect x="132" y="48" width="12" height="18" fill="#6B4423"/>
+        <rect x="150" y="48" width="6" height="6" fill="#2E1F14"/> <!-- 눈 -->
+
+        <!-- ========================================== -->
+        <!-- [수정됨] 주둥이 블록 (윗 주둥이, 아랫 주둥이, 코) -->
+        <!-- 머리 하단 y=66에 맞추기 위해 주둥이 조각 전체를 y축으로 6px 내림 -->
+        <!-- 아랫 주둥이 하단 y=60+6=66 -->
+        <!-- ========================================== -->
+        <rect x="162" y="54" width="12" height="6" fill="#A0672F"/>  <!-- 윗 주둥이 (이전 y=48) -->
+        <rect x="162" y="60" width="18" height="6" fill="#D9B285"/>  <!-- 아랫 주둥이 (이전 y=54) -->
+        <rect x="174" y="54" width="6" height="6" fill="#2E1F14"/>   <!-- 코 (이전 y=48) -->
+
+        <!-- ========================================== -->
+        <!-- [수정됨] 킁킁 액션 마크 -->
+        <!-- 주둥이가 내려간 만큼 마크 그룹 전체를 y축으로 6px 내림 -->
+        <!-- ========================================== -->
+        <g opacity="0">
+          <animate attributeName="opacity" values="0; 0; 1; 0; 1; 0; 1; 0; 1; 0" keyTimes="0; 0.6; 0.65; 0.7; 0.75; 0.8; 0.85; 0.9; 0.95; 1" dur="5s" calcMode="discrete" repeatCount="indefinite"/>
+          <rect x="186" y="48" width="6" height="6" fill="#6B4423"/> <!-- 이전 y=42 -->
+          <rect x="186" y="60" width="6" height="6" fill="#6B4423"/> <!-- 이전 y=54 -->
+        </g>
+        <g opacity="0">
+          <animate attributeName="opacity" values="0; 0; 0; 1; 0; 1; 0; 1; 0; 0" keyTimes="0; 0.6; 0.65; 0.7; 0.75; 0.8; 0.85; 0.9; 0.95; 1" dur="5s" calcMode="discrete" repeatCount="indefinite"/>
+          <rect x="192" y="54" width="6" height="6" fill="#6B4423"/> <!-- 이전 y=48 -->
+        </g>
+      </g>
+    </g>
+  </g>
+
+</g>
+
+</g>
+<g id="part_react">
+<g transform="translate(-360,4)">
+
+  <!-- 제 꼬리를 물려고 제자리에서 빙글빙글 도는 닥스훈트 (react) / 투명 배경 / SMIL 전용 -->
+  <!-- 6px 격자, 발바닥 y=66 기준. 0.6초에 한 바퀴: 왼쪽으로 몸 말기 → 뒷모습 → 오른쪽으로 몸 말기 → 뒷모습 -->
+  <!-- 색상: 브라운 #A0672F, 진갈색 #6B4423, 탠 #D9B285, 눈/코 #2E1F14 -->
+  <g transform="translate(360, 46)">
+    <ellipse cx="72" cy="70" rx="66" ry="4" fill="#000000" opacity="0.12"/>
+
+    <!-- 꼬리 쪽(왼쪽)으로 몸을 만 모습 -->
+    <g>
+      <animate attributeName="opacity" values="1;0;0;0;1" keyTimes="0;0.25;0.5;0.75;1" dur="0.6s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="54" y="54" width="12" height="6" fill="#6B4423"/> <!-- 먼 쪽 뒷다리 -->
+      <rect x="108" y="54" width="12" height="6" fill="#6B4423"/> <!-- 먼 쪽 앞다리 -->
+      <rect x="30" y="36" width="84" height="18" fill="#A0672F"/> <!-- 둥글게 만 긴 몸통 -->
+      <rect x="36" y="48" width="72" height="6" fill="#D9B285"/> <!-- 배 -->
+      <rect x="42" y="54" width="12" height="6" fill="#A0672F"/> <!-- 뒷다리 -->
+      <rect x="42" y="60" width="12" height="6" fill="#D9B285"/>
+      <rect x="96" y="54" width="12" height="6" fill="#A0672F"/> <!-- 앞다리 -->
+      <rect x="96" y="60" width="12" height="6" fill="#D9B285"/>
+      <rect x="96" y="24" width="18" height="12" fill="#A0672F"/> <!-- 뒤로 휘어진 목 -->
+      <rect x="66" y="18" width="30" height="18" fill="#A0672F"/> <!-- 등 위로 돌린 머리 -->
+      <rect x="54" y="24" width="12" height="6" fill="#A0672F"/> <!-- 주둥이 -->
+      <rect x="54" y="30" width="12" height="6" fill="#D9B285"/> <!-- 아래턱 -->
+      <rect x="48" y="24" width="6" height="6" fill="#2E1F14"/> <!-- 코 -->
+      <rect x="72" y="24" width="6" height="6" fill="#2E1F14"/> <!-- 눈 -->
+      <rect x="90" y="24" width="12" height="18" fill="#6B4423"/> <!-- 펄럭이는 귀 -->
+      <rect x="18" y="30" width="18" height="6" fill="#A0672F"/> <!-- 꼬리 -->
+      <rect x="30" y="24" width="18" height="6" fill="#A0672F"/> <!-- 코끝에 닿은 꼬리 끝 -->
+      <rect x="132" y="60" width="6" height="6" fill="#D9B285"/> <!-- 흙먼지 -->
+      <rect x="138" y="54" width="6" height="6" fill="#D9B285"/>
+    </g>
+
+    <!-- 도는 중: 뒷모습 -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;0;0;0" keyTimes="0;0.25;0.5;0.75;1" dur="0.6s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="66" y="54" width="12" height="6" fill="#6B4423"/> <!-- 먼 쪽 다리 -->
+      <rect x="54" y="30" width="36" height="24" fill="#A0672F"/> <!-- 뒤에서 본 몸통 -->
+      <rect x="60" y="48" width="24" height="6" fill="#D9B285"/> <!-- 배 -->
+      <rect x="54" y="54" width="12" height="6" fill="#A0672F"/> <!-- 다리 -->
+      <rect x="54" y="60" width="12" height="6" fill="#D9B285"/>
+      <rect x="78" y="54" width="12" height="6" fill="#A0672F"/>
+      <rect x="78" y="60" width="12" height="6" fill="#D9B285"/>
+      <rect x="84" y="18" width="6" height="12" fill="#A0672F"/> <!-- 번쩍 든 꼬리 -->
+      <rect x="84" y="12" width="12" height="6" fill="#A0672F"/>
+      <rect x="30" y="18" width="30" height="18" fill="#A0672F"/> <!-- 옆으로 돌린 머리 -->
+      <rect x="18" y="24" width="12" height="6" fill="#A0672F"/> <!-- 주둥이 -->
+      <rect x="18" y="30" width="12" height="6" fill="#D9B285"/> <!-- 아래턱 -->
+      <rect x="18" y="24" width="6" height="6" fill="#2E1F14"/> <!-- 코 -->
+      <rect x="36" y="24" width="6" height="6" fill="#2E1F14"/> <!-- 눈 -->
+      <rect x="48" y="24" width="12" height="18" fill="#6B4423"/> <!-- 귀 -->
+      <rect x="6" y="60" width="6" height="6" fill="#D9B285"/> <!-- 흙먼지 -->
+      <rect x="0" y="54" width="6" height="6" fill="#D9B285"/>
+    </g>
+
+    <!-- 반대쪽(오른쪽)으로 몸을 만 모습 -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.25;0.5;0.75;1" dur="0.6s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="78" y="54" width="12" height="6" fill="#6B4423"/> <!-- 먼 쪽 뒷다리 -->
+      <rect x="24" y="54" width="12" height="6" fill="#6B4423"/> <!-- 먼 쪽 앞다리 -->
+      <rect x="30" y="36" width="84" height="18" fill="#A0672F"/> <!-- 둥글게 만 긴 몸통 -->
+      <rect x="36" y="48" width="72" height="6" fill="#D9B285"/> <!-- 배 -->
+      <rect x="90" y="54" width="12" height="6" fill="#A0672F"/> <!-- 뒷다리 -->
+      <rect x="90" y="60" width="12" height="6" fill="#D9B285"/>
+      <rect x="36" y="54" width="12" height="6" fill="#A0672F"/> <!-- 앞다리 -->
+      <rect x="36" y="60" width="12" height="6" fill="#D9B285"/>
+      <rect x="30" y="24" width="18" height="12" fill="#A0672F"/> <!-- 뒤로 휘어진 목 -->
+      <rect x="48" y="18" width="30" height="18" fill="#A0672F"/> <!-- 등 위로 돌린 머리 -->
+      <rect x="78" y="24" width="12" height="6" fill="#A0672F"/> <!-- 주둥이 -->
+      <rect x="78" y="30" width="12" height="6" fill="#D9B285"/> <!-- 아래턱 -->
+      <rect x="90" y="24" width="6" height="6" fill="#2E1F14"/> <!-- 코 -->
+      <rect x="66" y="24" width="6" height="6" fill="#2E1F14"/> <!-- 눈 -->
+      <rect x="42" y="24" width="12" height="18" fill="#6B4423"/> <!-- 펄럭이는 귀 -->
+      <rect x="108" y="30" width="18" height="6" fill="#A0672F"/> <!-- 꼬리 -->
+      <rect x="108" y="24" width="12" height="6" fill="#A0672F"/>
+      <rect x="114" y="18" width="12" height="6" fill="#A0672F"/> <!-- 도망가는 꼬리 끝 -->
+      <rect x="6" y="60" width="6" height="6" fill="#D9B285"/> <!-- 흙먼지 -->
+      <rect x="0" y="54" width="6" height="6" fill="#D9B285"/>
+    </g>
+
+    <!-- 도는 중: 뒷모습 (반대 방향) -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;0;1;0" keyTimes="0;0.25;0.5;0.75;1" dur="0.6s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="66" y="54" width="12" height="6" fill="#6B4423"/> <!-- 먼 쪽 다리 -->
+      <rect x="54" y="30" width="36" height="24" fill="#A0672F"/> <!-- 뒤에서 본 몸통 -->
+      <rect x="60" y="48" width="24" height="6" fill="#D9B285"/> <!-- 배 -->
+      <rect x="78" y="54" width="12" height="6" fill="#A0672F"/> <!-- 다리 -->
+      <rect x="78" y="60" width="12" height="6" fill="#D9B285"/>
+      <rect x="54" y="54" width="12" height="6" fill="#A0672F"/>
+      <rect x="54" y="60" width="12" height="6" fill="#D9B285"/>
+      <rect x="54" y="18" width="6" height="12" fill="#A0672F"/> <!-- 번쩍 든 꼬리 -->
+      <rect x="48" y="12" width="12" height="6" fill="#A0672F"/>
+      <rect x="84" y="18" width="30" height="18" fill="#A0672F"/> <!-- 옆으로 돌린 머리 -->
+      <rect x="114" y="24" width="12" height="6" fill="#A0672F"/> <!-- 주둥이 -->
+      <rect x="114" y="30" width="12" height="6" fill="#D9B285"/> <!-- 아래턱 -->
+      <rect x="120" y="24" width="6" height="6" fill="#2E1F14"/> <!-- 코 -->
+      <rect x="102" y="24" width="6" height="6" fill="#2E1F14"/> <!-- 눈 -->
+      <rect x="84" y="24" width="12" height="18" fill="#6B4423"/> <!-- 귀 -->
+      <rect x="132" y="60" width="6" height="6" fill="#D9B285"/> <!-- 흙먼지 -->
+      <rect x="138" y="54" width="6" height="6" fill="#D9B285"/>
+    </g>
+  </g>
+
+</g>
+
+</g>
+<g id="part_bark">
+<g transform="translate(-360,4)">
+
+  <!-- 2. 제자리에 서서 짖기 (기존 베이스 모델 유지 + 입 벌림 애니메이션) -->
+  <!-- 중앙에 배치 (translate 360, 46) -->
+  <g transform="translate(360, 46)">
+    
+    <!-- 고정된 바닥 그림자 -->
+    <ellipse cx="84" cy="70" rx="82" ry="4" fill="#000000" opacity="0.12"/>
+
+    <!-- 짖는 반동으로 몸이 가볍게 들썩임 (0.8초 주기) -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 2; 0 0" keyTimes="0;0.5;1" dur="0.8s" calcMode="discrete" repeatCount="indefinite"/>
+
+      <!-- 매우 빠르게 흔드는 꼬리 (0.2초 주기) -->
+      <g>
+        <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="0.2s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="0" y="12" width="12" height="6" fill="#A0672F"/>
+        <rect x="6" y="18" width="12" height="6" fill="#A0672F"/>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="0.2s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="6" y="6" width="12" height="6" fill="#A0672F"/>
+        <rect x="12" y="12" width="6" height="12" fill="#A0672F"/>
+      </g>
+      <rect x="12" y="24" width="6" height="6" fill="#A0672F"/>
+
+      <!-- 긴 몸통 (기존 베이스 완전 동일) -->
+      <rect x="12" y="30" width="120" height="24" fill="#A0672F"/>
+      <rect x="24" y="48" width="96" height="6" fill="#D9B285"/>
+
+      <!-- 머리 상단부 (기존 베이스 완전 동일) -->
+      <rect x="120" y="12" width="30" height="24" fill="#A0672F"/> <!-- 머리 -->
+      <rect x="120" y="18" width="12" height="18" fill="#6B4423"/> <!-- 귀 -->
+      <rect x="150" y="18" width="12" height="6" fill="#A0672F"/>  <!-- 윗 주둥이 -->
+      <rect x="162" y="18" width="6" height="6" fill="#2E1F14"/>   <!-- 코 -->
+      <rect x="138" y="18" width="6" height="6" fill="#2E1F14"/>   <!-- 눈 -->
+
+      <!-- 짖기 애니메이션: 입 벌림 + 짖음 표시 -->
+      <!-- 입 다문 상태 (프레임 1) -->
+      <g>
+        <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="0.8s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="150" y="24" width="18" height="6" fill="#D9B285"/>
+      </g>
+      <!-- 입 벌린 상태 + 짖음 파티클 (프레임 2) -->
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="0.8s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="144" y="30" width="18" height="6" fill="#D9B285"/> <!-- 아래로 떨어진 턱 -->
+        
+        <!-- 짖음 표시(Bark line) -->
+        <rect x="174" y="12" width="6" height="6" fill="#2E1F14"/>
+        <rect x="186" y="6" width="6" height="18" fill="#2E1F14"/>
+      </g>
+    </g>
+
+    <!-- 고정된 짧은 다리 (기존 걷기 베이스의 A프레임 다리 정지 상태) -->
+    <rect x="18" y="54" width="12" height="6" fill="#A0672F"/><rect x="18" y="60" width="12" height="6" fill="#D9B285"/>
+    <rect x="36" y="54" width="12" height="6" fill="#6B4423"/><rect x="102" y="54" width="12" height="6" fill="#6B4423"/>
+    <rect x="120" y="54" width="12" height="6" fill="#A0672F"/><rect x="120" y="60" width="12" height="6" fill="#D9B285"/>
+  </g>
+
+</g>
+
+</g>
+<g id="part_playbow">
+<g transform="translate(-100,4)">
+
+  <!-- 1. 플레이 바우 (Play Bow) -->
+  <!-- 색상: 브라운 #A0672F, 진갈색 #6B4423, 탠 #D9B285, 눈/코 #2E1F14, 혀 #ED94A4 -->
+  <g transform="translate(100, 46)">
+    
+    <!-- 바닥 그림자 (엎드릴 때 앞뒤로 매끄럽게 늘어남) -->
+    <ellipse cx="84" cy="70" rx="82" ry="4" fill="#000000" opacity="0.12">
+      <animate attributeName="rx" values="82; 82; 94; 94; 82; 82" keyTimes="0; 0.125; 0.15; 0.9; 0.925; 1" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="84; 84; 96; 96; 84; 84" keyTimes="0; 0.125; 0.15; 0.9; 0.925; 1" dur="4s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- ========================================== -->
+    <!-- 프레임 1: 평소 서 있는 자세 (0~0.5초, 3.7~4초) -->
+    <!-- ========================================== -->
+    <g>
+      <animate attributeName="opacity" values="1;0;0;0;1;1" keyTimes="0; 0.125; 0.15; 0.9; 0.925; 1" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+      
+      <!-- 몸통 / 머리 / 다리 (베이스 100% 동일) -->
+      <rect x="12" y="30" width="120" height="24" fill="#A0672F"/>
+      <rect x="24" y="48" width="96" height="6" fill="#D9B285"/>
+      <rect x="120" y="12" width="30" height="24" fill="#A0672F"/>
+      <rect x="120" y="18" width="12" height="18" fill="#6B4423"/>
+      <rect x="138" y="18" width="6" height="6" fill="#2E1F14"/>
+      <rect x="150" y="18" width="12" height="6" fill="#A0672F"/>
+      <rect x="150" y="24" width="18" height="6" fill="#D9B285"/>
+      <rect x="162" y="18" width="6" height="6" fill="#2E1F14"/>
+      
+      <rect x="18" y="54" width="12" height="6" fill="#A0672F"/><rect x="18" y="60" width="12" height="6" fill="#D9B285"/>
+      <rect x="36" y="54" width="12" height="6" fill="#6B4423"/>
+      <rect x="102" y="54" width="12" height="6" fill="#6B4423"/>
+      <rect x="120" y="54" width="12" height="6" fill="#A0672F"/><rect x="120" y="60" width="12" height="6" fill="#D9B285"/>
+
+      <!-- 평소 꼬리 -->
+      <rect x="12" y="24" width="6" height="6" fill="#A0672F"/>
+      <g>
+        <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="0.6s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="0" y="12" width="12" height="6" fill="#A0672F"/><rect x="6" y="18" width="12" height="6" fill="#A0672F"/>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="0.6s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="6" y="6" width="12" height="6" fill="#A0672F"/><rect x="12" y="12" width="6" height="12" fill="#A0672F"/>
+      </g>
+    </g>
+
+    <!-- ========================================== -->
+    <!-- 프레임 2: 중간 트랜지션 (내려가는/올라가는 순간의 짧은 프레임) -->
+    <!-- ========================================== -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;0;1;0;0" keyTimes="0; 0.125; 0.15; 0.9; 0.925; 1" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+      
+      <rect x="12" y="30" width="30" height="24" fill="#A0672F"/><rect x="24" y="48" width="18" height="6" fill="#D9B285"/>
+      <rect x="42" y="36" width="48" height="24" fill="#A0672F"/><rect x="42" y="54" width="48" height="6" fill="#D9B285"/>
+      <rect x="90" y="42" width="30" height="24" fill="#A0672F"/><rect x="90" y="60" width="30" height="6" fill="#D9B285"/>
+      
+      <rect x="120" y="18" width="30" height="24" fill="#A0672F"/>
+      <rect x="120" y="42" width="12" height="12" fill="#A0672F"/> <!-- 머리와 몸을 잇는 목 -->
+      <rect x="120" y="24" width="12" height="18" fill="#6B4423"/>
+      <rect x="138" y="24" width="6" height="6" fill="#2E1F14"/>
+      <rect x="150" y="24" width="12" height="6" fill="#A0672F"/><rect x="150" y="30" width="18" height="6" fill="#D9B285"/>
+      <rect x="162" y="24" width="6" height="6" fill="#2E1F14"/>
+      
+      <!-- 살짝 접힌 앞다리 -->
+      <rect x="120" y="54" width="12" height="6" fill="#A0672F"/><rect x="126" y="60" width="12" height="6" fill="#D9B285"/>
+      <rect x="18" y="54" width="12" height="6" fill="#A0672F"/><rect x="18" y="60" width="12" height="6" fill="#D9B285"/>
+      <rect x="36" y="54" width="12" height="6" fill="#6B4423"/>
+    </g>
+
+    <!-- ========================================== -->
+    <!-- 프레임 3: 플레이 바우 유지 (0.6초~3.6초) -->
+    <!-- ========================================== -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0;0;0" keyTimes="0; 0.125; 0.15; 0.9; 0.925; 1" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+
+      <!-- A그룹 (고정): 가슴, 앞다리, 머리 (절대 움직이지 않음) -->
+      <g>
+        <!-- 끊어짐 방지용 패치 -->
+        <rect x="24" y="36" width="12" height="12" fill="#A0672F"/><rect x="24" y="48" width="12" height="6" fill="#D9B285"/>
+        <!-- 경사로 내려가는 등허리 -->
+        <rect x="36" y="36" width="24" height="18" fill="#A0672F"/><rect x="36" y="54" width="24" height="6" fill="#D9B285"/>
+        <rect x="60" y="42" width="24" height="18" fill="#A0672F"/><rect x="60" y="60" width="24" height="6" fill="#D9B285"/>
+        <rect x="84" y="42" width="30" height="18" fill="#A0672F"/><rect x="84" y="60" width="30" height="6" fill="#D9B285"/>
+        
+        <!-- 바닥으로 엎드린 앞다리 -->
+        <rect x="120" y="54" width="24" height="6" fill="#6B4423"/><rect x="144" y="54" width="6" height="6" fill="#D9B285"/>
+        <rect x="114" y="60" width="24" height="6" fill="#A0672F"/><rect x="138" y="60" width="12" height="6" fill="#D9B285"/>
+
+        <!-- 정면을 올려다보는 머리와 헥헥거리는 입 -->
+        <rect x="114" y="24" width="30" height="24" fill="#A0672F"/>
+        <rect x="114" y="30" width="12" height="18" fill="#6B4423"/>
+        <rect x="132" y="30" width="6" height="6" fill="#2E1F14"/>
+        <rect x="144" y="30" width="12" height="6" fill="#A0672F"/>
+        <rect x="156" y="30" width="6" height="6" fill="#2E1F14"/>
+        
+        <!-- 헥헥 (혀) -->
+        <rect x="144" y="36" width="12" height="6" fill="#6B4423"/>
+        <rect x="150" y="36" width="6" height="6" fill="#ED94A4"/>
+        <rect x="144" y="42" width="18" height="6" fill="#D9B285"/>
+      </g>
+
+      <!-- B그룹 (씰룩임): 엉덩이, 뒷다리, 꼬리 -->
+      <g>
+        <!-- 생동감 넘치는 좌우 엉덩이 씰룩임 (±3px) -->
+        <animateTransform attributeName="transform" type="translate" values="0,0; -6,0; 0,0" dur="0.25s" calcMode="discrete" repeatCount="indefinite"/>
+        
+        <rect x="12" y="30" width="24" height="18" fill="#A0672F"/><rect x="12" y="48" width="24" height="6" fill="#D9B285"/>
+        <rect x="36" y="54" width="12" height="6" fill="#6B4423"/><rect x="36" y="60" width="12" height="6" fill="#6B4423"/>
+        <rect x="18" y="54" width="12" height="6" fill="#A0672F"/><rect x="18" y="60" width="12" height="6" fill="#D9B285"/>
+        
+        <!-- 미친듯이 흔들리는 꼬리 잔상 -->
+        <rect x="12" y="24" width="6" height="6" fill="#A0672F"/>
+        <g>
+          <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="0.1s" calcMode="discrete" repeatCount="indefinite"/>
+          <rect x="0" y="12" width="12" height="6" fill="#A0672F"/><rect x="6" y="18" width="12" height="6" fill="#A0672F"/>
+        </g>
+        <g opacity="0">
+          <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="0.1s" calcMode="discrete" repeatCount="indefinite"/>
+          <rect x="0" y="18" width="12" height="6" fill="#A0672F"/><rect x="6" y="24" width="6" height="6" fill="#A0672F"/>
+        </g>
+      </g>
+    </g>
+
+  </g>
+
+</g>
+
+</g>
+<g id="part_bounce">
+<g transform="translate(-100,4)">
+
+  <!-- 2. 제자리 잔뛰기 (Bounce with Anticipation & Spline) -->
+  <!-- 색상: 브라운 #A0672F, 진갈색 #6B4423, 탠 #D9B285, 눈/코 #2E1F14 -->
+  <g transform="translate(100, 46)">
+    
+    <!-- 그림자 (점프 시 살짝 수축) -->
+    <ellipse cx="84" cy="70" rx="82" ry="4" fill="#000000" opacity="0.12">
+      <animate attributeName="rx" 
+        values="82; 82; 76; 82; 82; 76; 82; 82" 
+        keyTimes="0; 0.2; 0.325; 0.45; 0.55; 0.675; 0.8; 1" 
+        dur="2s" calcMode="spline" 
+        keySplines="0 0 1 1; 0.1 0.8 0.3 1; 0.7 0 0.9 0.2; 0 0 1 1; 0.1 0.8 0.3 1; 0.7 0 0.9 0.2; 0 0 1 1" 
+        repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- 몸통 전체 포물선 점프 애니메이션 (최대 높이 6px 잔뛰기) -->
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="0,0; 0,0; 0,-6; 0,0; 0,0; 0,-6; 0,0; 0,0" 
+        keyTimes="0; 0.2; 0.325; 0.45; 0.55; 0.675; 0.8; 1" 
+        dur="2s" calcMode="spline" 
+        keySplines="0 0 1 1; 0.1 0.8 0.3 1; 0.7 0 0.9 0.2; 0 0 1 1; 0.1 0.8 0.3 1; 0.7 0 0.9 0.2; 0 0 1 1" 
+        repeatCount="indefinite"/>
+
+      <!-- ========================================== -->
+      <!-- 프레임 1: 평소 서 있는 자세 (착지 유지 구간) -->
+      <!-- ========================================== -->
+      <g>
+        <animate attributeName="opacity" values="1;0;0;0;0;0;1;1" keyTimes="0; 0.1; 0.2; 0.45; 0.55; 0.8; 0.9; 1" dur="2s" calcMode="discrete" repeatCount="indefinite"/>
+        
+        <rect x="12" y="30" width="120" height="24" fill="#A0672F"/><rect x="24" y="48" width="96" height="6" fill="#D9B285"/>
+        <rect x="120" y="12" width="30" height="24" fill="#A0672F"/><rect x="120" y="18" width="12" height="18" fill="#6B4423"/>
+        <rect x="138" y="18" width="6" height="6" fill="#2E1F14"/><rect x="150" y="18" width="12" height="6" fill="#A0672F"/>
+        <rect x="150" y="24" width="18" height="6" fill="#D9B285"/><rect x="162" y="18" width="6" height="6" fill="#2E1F14"/>
+        
+        <rect x="18" y="54" width="12" height="6" fill="#A0672F"/><rect x="18" y="60" width="12" height="6" fill="#D9B285"/>
+        <rect x="36" y="54" width="12" height="6" fill="#6B4423"/><rect x="102" y="54" width="12" height="6" fill="#6B4423"/>
+        <rect x="120" y="54" width="12" height="6" fill="#A0672F"/><rect x="120" y="60" width="12" height="6" fill="#D9B285"/>
+        
+        <rect x="12" y="24" width="6" height="6" fill="#A0672F"/>
+        <g><animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="0.2s" calcMode="discrete" repeatCount="indefinite"/><rect x="0" y="12" width="12" height="6" fill="#A0672F"/><rect x="6" y="18" width="12" height="6" fill="#A0672F"/></g>
+        <g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="0.2s" calcMode="discrete" repeatCount="indefinite"/><rect x="6" y="6" width="12" height="6" fill="#A0672F"/><rect x="12" y="12" width="6" height="12" fill="#A0672F"/></g>
+      </g>
+
+      <!-- ========================================== -->
+      <!-- 프레임 2: 스퀴시 (뛰기 직전 움츠림 & 착지 반동) -->
+      <!-- 몸통이 전체적으로 6px 내려가고 귀도 떨어짐 -->
+      <!-- ========================================== -->
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;1;0;1;0;1;0;0" keyTimes="0; 0.1; 0.2; 0.45; 0.55; 0.8; 0.9; 1" dur="2s" calcMode="discrete" repeatCount="indefinite"/>
+        
+        <!-- 몸통 + 머리 (y축 +6px 이동) -->
+        <g transform="translate(0, 6)">
+          <rect x="12" y="30" width="120" height="24" fill="#A0672F"/><rect x="24" y="48" width="96" height="6" fill="#D9B285"/>
+          <rect x="120" y="12" width="30" height="24" fill="#A0672F"/>
+          <rect x="120" y="18" width="12" height="18" fill="#6B4423"/> <!-- 귀도 자연스레 내려감 -->
+          <rect x="138" y="18" width="6" height="6" fill="#2E1F14"/><rect x="150" y="18" width="12" height="6" fill="#A0672F"/>
+          <rect x="150" y="24" width="18" height="6" fill="#D9B285"/><rect x="162" y="18" width="6" height="6" fill="#2E1F14"/>
+          <rect x="12" y="24" width="6" height="6" fill="#A0672F"/>
+          <!-- 꼬리 -->
+          <g><animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="0.2s" calcMode="discrete" repeatCount="indefinite"/><rect x="0" y="12" width="12" height="6" fill="#A0672F"/><rect x="6" y="18" width="12" height="6" fill="#A0672F"/></g>
+          <g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="0.2s" calcMode="discrete" repeatCount="indefinite"/><rect x="6" y="6" width="12" height="6" fill="#A0672F"/><rect x="12" y="12" width="6" height="12" fill="#A0672F"/></g>
+        </g>
+        
+        <!-- 다리: 움츠릴 때는 발바닥만 바닥에 닿아 보임 -->
+        <rect x="18" y="60" width="12" height="6" fill="#D9B285"/>
+        <rect x="36" y="60" width="12" height="6" fill="#D9B285"/>
+        <rect x="102" y="60" width="12" height="6" fill="#D9B285"/>
+        <rect x="120" y="60" width="12" height="6" fill="#D9B285"/>
+      </g>
+
+      <!-- ========================================== -->
+      <!-- 프레임 3: 공중 체공 (다리 접고, 귀 펄럭임) -->
+      <!-- 위쪽의 animateTransform에 의해 하늘로 6px 날아오름 -->
+      <!-- ========================================== -->
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;0;1;0;0;0" keyTimes="0; 0.1; 0.2; 0.45; 0.55; 0.8; 0.9; 1" dur="2s" calcMode="discrete" repeatCount="indefinite"/>
+        
+        <rect x="12" y="30" width="120" height="24" fill="#A0672F"/><rect x="24" y="48" width="96" height="6" fill="#D9B285"/>
+        <rect x="120" y="12" width="30" height="24" fill="#A0672F"/>
+        
+        <!-- 반동으로 위로 휙 들린 귀 (y=6) -->
+        <rect x="120" y="6" width="12" height="18" fill="#6B4423"/>
+        
+        <rect x="138" y="18" width="6" height="6" fill="#2E1F14"/><rect x="150" y="18" width="12" height="6" fill="#A0672F"/>
+        <rect x="150" y="24" width="18" height="6" fill="#D9B285"/><rect x="162" y="18" width="6" height="6" fill="#2E1F14"/>
+        
+        <!-- 몸통 쪽으로 바짝 접힌 다리 -->
+        <rect x="36" y="54" width="12" height="6" fill="#6B4423"/><rect x="42" y="60" width="6" height="6" fill="#D9B285"/>
+        <rect x="24" y="54" width="12" height="6" fill="#A0672F"/><rect x="30" y="60" width="6" height="6" fill="#D9B285"/>
+        <rect x="102" y="54" width="12" height="6" fill="#6B4423"/><rect x="108" y="60" width="6" height="6" fill="#D9B285"/>
+        <rect x="114" y="54" width="12" height="6" fill="#A0672F"/><rect x="120" y="60" width="6" height="6" fill="#D9B285"/>
+
+        <rect x="12" y="24" width="6" height="6" fill="#A0672F"/>
+        <g><animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="0.2s" calcMode="discrete" repeatCount="indefinite"/><rect x="0" y="12" width="12" height="6" fill="#A0672F"/><rect x="6" y="18" width="12" height="6" fill="#A0672F"/></g>
+        <g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="0.2s" calcMode="discrete" repeatCount="indefinite"/><rect x="6" y="6" width="12" height="6" fill="#A0672F"/><rect x="12" y="12" width="6" height="12" fill="#A0672F"/></g>
+      </g>
+    </g>
+    
   </g>
 
 </g>
@@ -211,106 +1282,244 @@
 </g>
 
 </g>
-<g id="part_react">
-<g transform="translate(-360,4)">
+<g id="part_lick">
+<g transform="translate(-368,18)">
 
-  <!-- 제 꼬리를 물려고 제자리에서 빙글빙글 도는 닥스훈트 (react) / 투명 배경 / SMIL 전용 -->
-  <!-- 6px 격자, 발바닥 y=66 기준. 0.6초에 한 바퀴: 왼쪽으로 몸 말기 → 뒷모습 → 오른쪽으로 몸 말기 → 뒷모습 -->
-  <!-- 색상: 브라운 #A0672F, 진갈색 #6B4423, 탠 #D9B285, 눈/코 #2E1F14 -->
-  <g transform="translate(360, 46)">
-    <ellipse cx="72" cy="70" rx="66" ry="4" fill="#000000" opacity="0.12"/>
+  <!-- 2. 앉아서 발 핥기 / 중앙 고정 / 짧고 둥근 비율(베이스 모델 형태) -->
+  <!-- 색상: 브라운 #A0672F, 진갈색 #6B4423, 탠 #D9B285, 눈/코 #2E1F14, 혀 #ED94A4 -->
+  <g transform="translate(380, 20)">
+    
+    <!-- 바닥 그림자 -->
+    <ellipse cx="48" cy="82" rx="45" ry="4" fill="#000000" opacity="0.12"/>
 
-    <!-- 꼬리 쪽(왼쪽)으로 몸을 만 모습 -->
+    <!-- ========================================== -->
+    <!-- 뒤쪽에서 살랑거리는 꼬리 (0.6초 주기 토글) -->
+    <!-- ========================================== -->
     <g>
-      <animate attributeName="opacity" values="1;0;0;0;1" keyTimes="0;0.25;0.5;0.75;1" dur="0.6s" calcMode="discrete" repeatCount="indefinite"/>
-      <rect x="54" y="54" width="12" height="6" fill="#6B4423"/> <!-- 먼 쪽 뒷다리 -->
-      <rect x="108" y="54" width="12" height="6" fill="#6B4423"/> <!-- 먼 쪽 앞다리 -->
-      <rect x="30" y="36" width="84" height="18" fill="#A0672F"/> <!-- 둥글게 만 긴 몸통 -->
-      <rect x="36" y="48" width="72" height="6" fill="#D9B285"/> <!-- 배 -->
-      <rect x="42" y="54" width="12" height="6" fill="#A0672F"/> <!-- 뒷다리 -->
-      <rect x="42" y="60" width="12" height="6" fill="#D9B285"/>
-      <rect x="96" y="54" width="12" height="6" fill="#A0672F"/> <!-- 앞다리 -->
-      <rect x="96" y="60" width="12" height="6" fill="#D9B285"/>
-      <rect x="96" y="24" width="18" height="12" fill="#A0672F"/> <!-- 뒤로 휘어진 목 -->
-      <rect x="66" y="18" width="30" height="18" fill="#A0672F"/> <!-- 등 위로 돌린 머리 -->
-      <rect x="54" y="24" width="12" height="6" fill="#A0672F"/> <!-- 주둥이 -->
-      <rect x="54" y="30" width="12" height="6" fill="#D9B285"/> <!-- 아래턱 -->
-      <rect x="48" y="24" width="6" height="6" fill="#2E1F14"/> <!-- 코 -->
-      <rect x="72" y="24" width="6" height="6" fill="#2E1F14"/> <!-- 눈 -->
-      <rect x="90" y="24" width="12" height="18" fill="#6B4423"/> <!-- 펄럭이는 귀 -->
-      <rect x="18" y="30" width="18" height="6" fill="#A0672F"/> <!-- 꼬리 -->
-      <rect x="30" y="24" width="18" height="6" fill="#A0672F"/> <!-- 코끝에 닿은 꼬리 끝 -->
-      <rect x="132" y="60" width="6" height="6" fill="#D9B285"/> <!-- 흙먼지 -->
-      <rect x="138" y="54" width="6" height="6" fill="#D9B285"/>
+      <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="0.6s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="-6" y="66" width="18" height="6" fill="#A0672F"/>
+      <rect x="-12" y="60" width="12" height="6" fill="#A0672F"/>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="0.6s" calcMode="discrete" repeatCount="indefinite"/>
+      <rect x="-6" y="66" width="18" height="6" fill="#A0672F"/>
+      <rect x="-12" y="72" width="12" height="6" fill="#A0672F"/>
     </g>
 
-    <!-- 도는 중: 뒷모습 -->
-    <g opacity="0">
-      <animate attributeName="opacity" values="0;1;0;0;0" keyTimes="0;0.25;0.5;0.75;1" dur="0.6s" calcMode="discrete" repeatCount="indefinite"/>
-      <rect x="66" y="54" width="12" height="6" fill="#6B4423"/> <!-- 먼 쪽 다리 -->
-      <rect x="54" y="30" width="36" height="24" fill="#A0672F"/> <!-- 뒤에서 본 몸통 -->
-      <rect x="60" y="48" width="24" height="6" fill="#D9B285"/> <!-- 배 -->
-      <rect x="54" y="54" width="12" height="6" fill="#A0672F"/> <!-- 다리 -->
-      <rect x="54" y="60" width="12" height="6" fill="#D9B285"/>
-      <rect x="78" y="54" width="12" height="6" fill="#A0672F"/>
-      <rect x="78" y="60" width="12" height="6" fill="#D9B285"/>
-      <rect x="84" y="18" width="6" height="12" fill="#A0672F"/> <!-- 번쩍 든 꼬리 -->
-      <rect x="84" y="12" width="12" height="6" fill="#A0672F"/>
-      <rect x="30" y="18" width="30" height="18" fill="#A0672F"/> <!-- 옆으로 돌린 머리 -->
-      <rect x="18" y="24" width="12" height="6" fill="#A0672F"/> <!-- 주둥이 -->
-      <rect x="18" y="30" width="12" height="6" fill="#D9B285"/> <!-- 아래턱 -->
-      <rect x="18" y="24" width="6" height="6" fill="#2E1F14"/> <!-- 코 -->
-      <rect x="36" y="24" width="6" height="6" fill="#2E1F14"/> <!-- 눈 -->
-      <rect x="48" y="24" width="12" height="18" fill="#6B4423"/> <!-- 귀 -->
-      <rect x="6" y="60" width="6" height="6" fill="#D9B285"/> <!-- 흙먼지 -->
-      <rect x="0" y="54" width="6" height="6" fill="#D9B285"/>
+    <!-- 먼 쪽 앞다리 (바닥 지지용) -->
+    <rect x="60" y="66" width="6" height="6" fill="#6B4423"/>
+    <rect x="60" y="72" width="6" height="6" fill="#A0672F"/>
+
+    <!-- ========================================== -->
+    <!-- 짜리몽땅하고 둥근 몸통 (베이스 모델 비율 적용) -->
+    <!-- ========================================== -->
+    <rect x="12" y="42" width="42" height="30" fill="#A0672F"/> <!-- 둥근 등과 엉덩이 -->
+    <rect x="54" y="48" width="12" height="24" fill="#A0672F"/> <!-- 짧게 튀어나온 가슴 -->
+    <rect x="18" y="72" width="48" height="6" fill="#D9B285"/>  <!-- 바닥에 깔린 배 (탠) -->
+
+    <!-- 가까운 뒷다리 (바닥에 웅크림) -->
+    <rect x="18" y="54" width="18" height="18" fill="#6B4423"/> <!-- 허벅지 -->
+    <rect x="36" y="72" width="12" height="6" fill="#D9B285"/>  <!-- 뒷발 (탠) -->
+
+    <!-- ========================================== -->
+    <!-- 고개를 아래로 숙인 머리 -->
+    <!-- ========================================== -->
+    <!-- 머리 베이스 -->
+    <rect x="42" y="18" width="30" height="24" fill="#A0672F"/>
+    <!-- 축 늘어진 귀 -->
+    <rect x="42" y="24" width="12" height="18" fill="#6B4423"/>
+    <!-- 눈 -->
+    <rect x="60" y="24" width="6" height="6" fill="#2E1F14"/>
+    
+    <!-- 발을 향해 뻗은 주둥이 -->
+    <rect x="72" y="30" width="12" height="6" fill="#A0672F"/> <!-- 윗 주둥이 -->
+    <rect x="84" y="30" width="6" height="6" fill="#2E1F14"/>  <!-- 코 -->
+    <rect x="72" y="36" width="18" height="6" fill="#D9B285"/>  <!-- 아랫 주둥이 (탠) -->
+
+    <!-- ========================================== -->
+    <!-- 들고 있는 앞발과 날름거리는 혀 (1초 주기) -->
+    <!-- ========================================== -->
+    <g>
+      <!-- 혀를 핥을 때 앞발이 2px 위아래로 까딱거림 -->
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-2; 0,0" keyTimes="0;0.5;1" dur="1s" calcMode="discrete" repeatCount="indefinite"/>
+      
+      <rect x="54" y="48" width="18" height="6" fill="#A0672F"/> <!-- 짧은 앞다리 팔 -->
+      <rect x="72" y="42" width="12" height="6" fill="#D9B285"/> <!-- 위로 꺾어 든 앞발 -->
+
+      <!-- 코(y=30) 아래, 앞발(y=42) 사이에 나타나는 분홍색 혀 -->
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="1s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="84" y="42" width="6" height="6" fill="#ED94A4"/>
+      </g>
     </g>
 
-    <!-- 반대쪽(오른쪽)으로 몸을 만 모습 -->
-    <g opacity="0">
-      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.25;0.5;0.75;1" dur="0.6s" calcMode="discrete" repeatCount="indefinite"/>
-      <rect x="78" y="54" width="12" height="6" fill="#6B4423"/> <!-- 먼 쪽 뒷다리 -->
-      <rect x="24" y="54" width="12" height="6" fill="#6B4423"/> <!-- 먼 쪽 앞다리 -->
-      <rect x="30" y="36" width="84" height="18" fill="#A0672F"/> <!-- 둥글게 만 긴 몸통 -->
-      <rect x="36" y="48" width="72" height="6" fill="#D9B285"/> <!-- 배 -->
-      <rect x="90" y="54" width="12" height="6" fill="#A0672F"/> <!-- 뒷다리 -->
-      <rect x="90" y="60" width="12" height="6" fill="#D9B285"/>
-      <rect x="36" y="54" width="12" height="6" fill="#A0672F"/> <!-- 앞다리 -->
-      <rect x="36" y="60" width="12" height="6" fill="#D9B285"/>
-      <rect x="30" y="24" width="18" height="12" fill="#A0672F"/> <!-- 뒤로 휘어진 목 -->
-      <rect x="48" y="18" width="30" height="18" fill="#A0672F"/> <!-- 등 위로 돌린 머리 -->
-      <rect x="78" y="24" width="12" height="6" fill="#A0672F"/> <!-- 주둥이 -->
-      <rect x="78" y="30" width="12" height="6" fill="#D9B285"/> <!-- 아래턱 -->
-      <rect x="90" y="24" width="6" height="6" fill="#2E1F14"/> <!-- 코 -->
-      <rect x="66" y="24" width="6" height="6" fill="#2E1F14"/> <!-- 눈 -->
-      <rect x="42" y="24" width="12" height="18" fill="#6B4423"/> <!-- 펄럭이는 귀 -->
-      <rect x="108" y="30" width="18" height="6" fill="#A0672F"/> <!-- 꼬리 -->
-      <rect x="108" y="24" width="12" height="6" fill="#A0672F"/>
-      <rect x="114" y="18" width="12" height="6" fill="#A0672F"/> <!-- 도망가는 꼬리 끝 -->
-      <rect x="6" y="60" width="6" height="6" fill="#D9B285"/> <!-- 흙먼지 -->
-      <rect x="0" y="54" width="6" height="6" fill="#D9B285"/>
+  </g>
+
+</g>
+
+</g>
+<g id="part_run">
+<g transform="translate(0,56)">
+
+  <!-- 1. 달리기 (갤럽 모션) / 투명 배경 / SMIL 애니메이션 -->
+  <!-- 색상: 브라운 #A0672F, 진갈색 #6B4423, 탠 #D9B285, 눈/코 #2E1F14 -->
+  <g>
+    <!-- 약 10초 주기로 배너를 빠르게 횡단 (걷기의 2.5~3배 속도) -->
+    
+
+    <!-- 바닥 그림자 (프레임에 맞춰 크기와 위치가 약간 변함) -->
+    <ellipse cx="100" cy="64" rx="100" ry="4" fill="#000000" opacity="0.12">
+      <animate attributeName="rx" values="100; 70; 100" keyTimes="0;0.5;1" dur="0.36s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="100; 110; 100" keyTimes="0;0.5;1" dur="0.36s" calcMode="discrete" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- ========================================== -->
+    <!-- [프레임 1] 신장 프레임: 몸통이 10% 이상 길어지고 다리를 뻗음 -->
+    <!-- ========================================== -->
+    <g>
+      <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="0.36s" calcMode="discrete" repeatCount="indefinite"/>
+      <!-- 꼬리 (수평으로 곧게 뻗음) -->
+      <rect x="0" y="30" width="24" height="6" fill="#A0672F"/>
+      
+      <!-- 뒷다리 (뒤로 최대한 뻗음) -->
+      <rect x="0" y="48" width="30" height="6" fill="#6B4423"/> <!-- 먼 다리 -->
+      <rect x="6" y="54" width="18" height="6" fill="#A0672F"/><rect x="24" y="54" width="12" height="6" fill="#A0672F"/> <!-- 가까운 다리 -->
+      <rect x="18" y="54" width="6" height="6" fill="#D9B285"/> <!-- 가까운 발 -->
+      
+      <!-- 길어진 몸통 (길이 138px) -->
+      <rect x="24" y="30" width="138" height="18" fill="#A0672F"/>
+      <rect x="30" y="48" width="120" height="6" fill="#D9B285"/> <!-- 배 -->
+      
+      <!-- 머리 -->
+      <rect x="156" y="18" width="30" height="18" fill="#A0672F"/>
+      
+      <!-- [수정된 귀] 참고 코드의 프레임 A 형태 (바람에 날려 뒤로 젖혀짐) -->
+      <rect x="150" y="12" width="12" height="12" fill="#6B4423"/>
+      
+      <!-- 주둥이 및 눈/코 -->
+      <rect x="186" y="18" width="12" height="6" fill="#A0672F"/>
+      <rect x="186" y="24" width="18" height="6" fill="#D9B285"/>
+      <rect x="198" y="18" width="6" height="6" fill="#2E1F14"/> <!-- 코 -->
+      <rect x="174" y="18" width="6" height="6" fill="#2E1F14"/> <!-- 눈 -->
+      
+      <!-- 앞다리 (앞으로 최대한 뻗음) -->
+      <rect x="150" y="48" width="30" height="6" fill="#6B4423"/> <!-- 먼 다리 -->
+      <rect x="150" y="54" width="36" height="6" fill="#A0672F"/> <!-- 가까운 다리 -->
+      <rect x="180" y="54" width="6" height="6" fill="#D9B285"/> <!-- 가까운 발 -->
     </g>
 
-    <!-- 도는 중: 뒷모습 (반대 방향) -->
+    <!-- ========================================== -->
+    <!-- [프레임 2] 수축 프레임: 등이 굽고 다리가 가슴/배 아래로 모이며 공중에 뜸 -->
+    <!-- ========================================== -->
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0;0;1;0" keyTimes="0;0.25;0.5;0.75;1" dur="0.6s" calcMode="discrete" repeatCount="indefinite"/>
-      <rect x="66" y="54" width="12" height="6" fill="#6B4423"/> <!-- 먼 쪽 다리 -->
-      <rect x="54" y="30" width="36" height="24" fill="#A0672F"/> <!-- 뒤에서 본 몸통 -->
-      <rect x="60" y="48" width="24" height="6" fill="#D9B285"/> <!-- 배 -->
-      <rect x="78" y="54" width="12" height="6" fill="#A0672F"/> <!-- 다리 -->
-      <rect x="78" y="60" width="12" height="6" fill="#D9B285"/>
-      <rect x="54" y="54" width="12" height="6" fill="#A0672F"/>
-      <rect x="54" y="60" width="12" height="6" fill="#D9B285"/>
-      <rect x="54" y="18" width="6" height="12" fill="#A0672F"/> <!-- 번쩍 든 꼬리 -->
-      <rect x="48" y="12" width="12" height="6" fill="#A0672F"/>
-      <rect x="84" y="18" width="30" height="18" fill="#A0672F"/> <!-- 옆으로 돌린 머리 -->
-      <rect x="114" y="24" width="12" height="6" fill="#A0672F"/> <!-- 주둥이 -->
-      <rect x="114" y="30" width="12" height="6" fill="#D9B285"/> <!-- 아래턱 -->
-      <rect x="120" y="24" width="6" height="6" fill="#2E1F14"/> <!-- 코 -->
-      <rect x="102" y="24" width="6" height="6" fill="#2E1F14"/> <!-- 눈 -->
-      <rect x="84" y="24" width="12" height="18" fill="#6B4423"/> <!-- 귀 -->
-      <rect x="132" y="60" width="6" height="6" fill="#D9B285"/> <!-- 흙먼지 -->
-      <rect x="138" y="54" width="6" height="6" fill="#D9B285"/>
+      <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="0.36s" calcMode="discrete" repeatCount="indefinite"/>
+      <!-- 꼬리 -->
+      <rect x="42" y="36" width="18" height="6" fill="#A0672F"/>
+      
+      <!-- 뒷다리 (앞으로 끌어당겨짐) -->
+      <rect x="78" y="48" width="12" height="6" fill="#6B4423"/> <!-- 먼 다리 -->
+      <rect x="72" y="54" width="12" height="6" fill="#A0672F"/> <!-- 가까운 다리 -->
+      <rect x="78" y="54" width="6" height="6" fill="#D9B285"/> <!-- 가까운 발 -->
+      
+      <!-- 짧아지고 아치형으로 굽은 몸통 (혹처럼 위로 올라온 등) -->
+      <rect x="60" y="12" width="72" height="6" fill="#A0672F"/> <!-- 굽은 등 혹 -->
+      <rect x="54" y="18" width="84" height="24" fill="#A0672F"/>
+      <rect x="60" y="42" width="72" height="6" fill="#D9B285"/> <!-- 배 -->
+      
+      <!-- 몸 안쪽으로 당겨진 머리 -->
+      <rect x="132" y="18" width="30" height="18" fill="#A0672F"/>
+      
+      <!-- [수정된 귀] 참고 코드의 프레임 B 형태 (아래로 툭 떨어진 귀) -->
+      <rect x="132" y="24" width="12" height="18" fill="#6B4423"/>
+      
+      <!-- 주둥이 및 눈/코 -->
+      <rect x="162" y="18" width="12" height="6" fill="#A0672F"/>
+      <rect x="162" y="24" width="18" height="6" fill="#D9B285"/>
+      <rect x="174" y="18" width="6" height="6" fill="#2E1F14"/> <!-- 코 -->
+      <rect x="150" y="18" width="6" height="6" fill="#2E1F14"/> <!-- 눈 -->
+      
+      <!-- 앞다리 (뒤로 끌어당겨짐) -->
+      <rect x="114" y="48" width="12" height="6" fill="#6B4423"/> <!-- 먼 다리 -->
+      <rect x="108" y="54" width="12" height="6" fill="#A0672F"/> <!-- 가까운 다리 -->
+      <rect x="102" y="54" width="6" height="6" fill="#D9B285"/> <!-- 가까운 발 -->
+    </g>
+  </g>
+
+</g>
+
+</g>
+<g id="part_rest">
+<g transform="translate(-344,-2)">
+
+  <!-- 3. 바닥에 엎드려 쉬기 (Awake Sploot) / 눈 깜빡임, 꼬리 까딱, 귀 쫑긋 추가 -->
+  <!-- 중앙에 배치 (translate 360, 46) -->
+  <g transform="translate(360, 46)">
+    
+    <!-- 바닥 그림자 (엎드린 몸에 맞춰 넓게 퍼짐) -->
+    <ellipse cx="84" cy="76" rx="100" ry="4" fill="#000000" opacity="0.12"/>
+
+    <!-- 바닥에 앞뒤로 뻗은 다리 (기존 12x6 블록 유지) -->
+    <!-- 뒤로 뻗은 뒷다리 -->
+    <rect x="0" y="66" width="12" height="6" fill="#A0672F"/> <!-- 브라운 -->
+    <rect x="-12" y="66" width="12" height="6" fill="#D9B285"/> <!-- 탠 발끝 -->
+    <!-- 앞으로 뻗은 앞다리 -->
+    <rect x="132" y="66" width="12" height="6" fill="#A0672F"/> <!-- 브라운 -->
+    <rect x="144" y="66" width="12" height="6" fill="#D9B285"/> <!-- 탠 발끝 -->
+
+    <!-- 숨쉬기에 맞춰 상체가 아주 미세하게 오르내림 -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 2; 0 0" keyTimes="0;0.5;1" dur="2.4s" repeatCount="indefinite"/>
+
+      <!-- ========================================== -->
+      <!-- [추가] 심심한 듯 까딱거리는 꼬리 (3.2초 주기) -->
+      <!-- ========================================== -->
+      <rect x="12" y="54" width="6" height="6" fill="#A0672F"/> <!-- 고정된 꼬리 베이스 -->
+      <g>
+        <!-- 바닥에 내려놓은 상태 (대부분의 시간 유지) -->
+        <animate attributeName="opacity" values="1;0;1;0;1" keyTimes="0; 0.85; 0.9; 0.95; 1" dur="3.2s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="0" y="60" width="12" height="6" fill="#A0672F"/> 
+      </g>
+      <g opacity="0">
+        <!-- 바닥을 톡톡 치며 위로 살짝 들린 꼬리 -->
+        <animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0; 0.85; 0.9; 0.95; 1" dur="3.2s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="6" y="48" width="12" height="6" fill="#A0672F"/>
+        <rect x="0" y="42" width="12" height="6" fill="#A0672F"/>
+      </g>
+
+      <!-- 기존 베이스 몸통 100% 동일, y축만 18px 내려 바닥에 닿게 함 -->
+      <rect x="12" y="48" width="120" height="24" fill="#A0672F"/>
+      <rect x="24" y="66" width="96" height="6" fill="#D9B285"/> <!-- 바닥에 닿은 배 -->
+      <rect x="120" y="30" width="30" height="24" fill="#A0672F"/> <!-- 머리 베이스 -->
+      
+      <!-- ========================================== -->
+      <!-- [추가] 주변 소리에 가끔 쫑긋 반응하는 귀 (5초 주기) -->
+      <!-- ========================================== -->
+      <g>
+        <animate attributeName="opacity" values="1;0;1" keyTimes="0; 0.5; 0.55" dur="5s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="120" y="36" width="12" height="18" fill="#6B4423"/> <!-- 편안하게 축 늘어진 귀 -->
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;1;0" keyTimes="0; 0.5; 0.55" dur="5s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="120" y="36" width="12" height="12" fill="#6B4423"/> <!-- 살짝 바깥으로 튕기듯 접힌 귀 -->
+        <rect x="126" y="48" width="6" height="6" fill="#6B4423"/>
+      </g>
+
+      <rect x="150" y="36" width="12" height="6" fill="#A0672F"/>  <!-- 윗 주둥이 -->
+      <rect x="150" y="42" width="18" height="6" fill="#D9B285"/>  <!-- 아랫 주둥이 -->
+      <rect x="162" y="36" width="6" height="6" fill="#2E1F14"/>   <!-- 코 -->
+      
+      <!-- ========================================== -->
+      <!-- [추가] 자연스러운 눈 깜빡임 (4초 주기) -->
+      <!-- ========================================== -->
+      <g>
+        <animate attributeName="opacity" values="1;0;1" keyTimes="0; 0.9; 0.95" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="138" y="36" width="6" height="6" fill="#2E1F14"/> <!-- 동그랗게 뜬 눈 -->
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;1;0" keyTimes="0; 0.9; 0.95" dur="4s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="138" y="40" width="6" height="2" fill="#2E1F14"/> <!-- 가볍게 감은 눈 -->
+      </g>
+      
     </g>
   </g>
 
@@ -319,42 +1528,138 @@
 </g>
 </defs>
 <g>
-<animate attributeName="opacity" values="1;0" keyTimes="0;0.2353" dur="34s" calcMode="discrete" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="1;0" keyTimes="0;0.0842" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<g transform="translate(340,0)">
+
+<g transform="translate(174,0) scale(-1,1)"><use href="#part_sleep"/></g>
+</g>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.0842;0.1368" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<g transform="translate(340,0)">
+
+<g transform="translate(180,0) scale(-1,1)"><use href="#part_doze"/></g>
+</g>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.1368;0.1895" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<g transform="translate(340,0)">
+
+<g transform="translate(168,0) scale(-1,1)"><use href="#part_stretch"/></g>
+</g>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.1895;0.2316" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<g transform="translate(340,0)">
+
+<g transform="translate(168,0) scale(-1,1)"><use href="#part_shake"/></g>
+</g>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.2316;0.3263" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
 <g>
-<animateTransform attributeName="transform" type="translate" values="80 0; 160 -8; 160 -8" keyTimes="0; 0.2353; 1" dur="34s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="340 0; 340 0; 560 0; 560 0" keyTimes="0; 0.2316; 0.3263; 1" dur="95s" repeatCount="indefinite"/>
 <g><use href="#part_walk"/></g>
 </g>
 </g>
 
 <g opacity="0">
-<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.2353;0.4118" dur="34s" calcMode="discrete" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.3263;0.4105" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
 <g>
-<animateTransform attributeName="transform" type="translate" values="160 -8; 160 -8; 640 -8; 640 -8" keyTimes="0; 0.2353; 0.4118; 1" dur="34s" repeatCount="indefinite"/>
-<g><use href="#part_play"/></g>
+<animateTransform attributeName="transform" type="translate" values="560 0; 560 0; 660 0; 660 0" keyTimes="0; 0.3263; 0.4105; 1" dur="95s" repeatCount="indefinite"/>
+<g><use href="#part_sniff"/></g>
 </g>
 </g>
 
 <g opacity="0">
-<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.4118;0.6471" dur="34s" calcMode="discrete" repeatCount="indefinite"/>
-<g transform="translate(640,-8)">
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.4105;0.4632" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<g transform="translate(660,0)">
+
+<g><use href="#part_dig"/></g>
+</g>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.4632;0.5263" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<g transform="translate(660,0)">
+
+<g><use href="#part_observe"/></g>
+</g>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5263;0.5684" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<g transform="translate(660,0)">
 
 <g transform="translate(12,0)"><use href="#part_react"/></g>
 </g>
 </g>
 
 <g opacity="0">
-<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.6471;0.8235" dur="34s" calcMode="discrete" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5684;0.6105" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<g transform="translate(660,0)">
+
+<g><use href="#part_bark"/></g>
+</g>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.6105;0.6526" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<g transform="translate(660,0)">
+
+<g><use href="#part_playbow"/></g>
+</g>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.6526;0.6842" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<g transform="translate(660,0)">
+
+<g><use href="#part_bounce"/></g>
+</g>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.6842;0.7579" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
 <g>
-<animateTransform attributeName="transform" type="translate" values="640 -8; 640 -8; 160 -8; 160 -8" keyTimes="0; 0.6471; 0.8235; 1" dur="34s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="660 0; 660 0; 120 0; 120 0" keyTimes="0; 0.6842; 0.7579; 1" dur="95s" repeatCount="indefinite"/>
 <g transform="translate(168,0) scale(-1,1)"><use href="#part_play"/></g>
 </g>
 </g>
 
 <g opacity="0">
-<animate attributeName="opacity" values="0;1" keyTimes="0;0.8235" dur="34s" calcMode="discrete" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.7579;0.8211" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<g transform="translate(120,0)">
+
+<g transform="translate(144,0) scale(-1,1)"><use href="#part_lick"/></g>
+</g>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.8211;0.8632" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
 <g>
-<animateTransform attributeName="transform" type="translate" values="160 -8; 160 -8; 80 0" keyTimes="0; 0.8235; 1" dur="34s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="120 0; 120 0; 560 0; 560 0" keyTimes="0; 0.8211; 0.8632; 1" dur="95s" repeatCount="indefinite"/>
+<g transform="translate(-16,0)"><use href="#part_run"/></g>
+</g>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.8632;0.9263" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<g>
+<animateTransform attributeName="transform" type="translate" values="560 0; 560 0; 340 0; 340 0" keyTimes="0; 0.8632; 0.9263; 1" dur="95s" repeatCount="indefinite"/>
 <g transform="translate(168,0) scale(-1,1)"><use href="#part_walk"/></g>
+</g>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;1" keyTimes="0;0.9263" dur="95s" calcMode="discrete" repeatCount="indefinite"/>
+<g transform="translate(340,0)">
+
+<g transform="translate(184,0) scale(-1,1)"><use href="#part_rest"/></g>
 </g>
 </g>
 </svg>
